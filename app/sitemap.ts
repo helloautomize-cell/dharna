@@ -1,0 +1,151 @@
+import type { MetadataRoute } from "next";
+import { posts } from "@/lib/blog";
+import { guides } from "@/lib/guides";
+import { legalDocs } from "@/lib/legal";
+import { isoDate, STATIC_CONTENT_REVIEWED } from "@/lib/seo/dates";
+import { SITE_URL } from "@/lib/seo/url";
+import { site } from "@/lib/site-config";
+
+export const dynamic = "force-static";
+
+type ChangeFrequency = NonNullable<MetadataRoute.Sitemap[number]["changeFrequency"]>;
+
+type SitemapEntryInput = {
+  path: string;
+  lastModified: string;
+  changeFrequency: ChangeFrequency;
+  priority: number;
+  images?: string[];
+};
+
+const latestGuideReview = guides.map((guide) => isoDate(guide.reviewed)).sort().at(-1) ?? STATIC_CONTENT_REVIEWED;
+
+function absoluteImage(path: string): string {
+  return `${SITE_URL}${path}`;
+}
+
+function entry({ path, lastModified, changeFrequency, priority, images = [] }: SitemapEntryInput): MetadataRoute.Sitemap[number] {
+  return {
+    url: `${SITE_URL}${path}`,
+    lastModified,
+    changeFrequency,
+    priority,
+    ...(images.length ? { images: images.map(absoluteImage) } : {}),
+  };
+}
+
+const homeImages = [
+  "/images/dr-portrait-coat.jpg",
+  "/images/clinic-entrance.jpg",
+  "/images/robotic-console-1.jpg",
+  "/images/surgery-robotic-team.jpg",
+];
+
+const aboutImages = [
+  "/images/dr-corridor-full.jpg",
+  "/images/robotic-console-1.jpg",
+  "/images/surgery-robotic-team.jpg",
+  "/images/robotic-console-open.jpg",
+  "/images/teaching-venkateshwar.jpg",
+  "/images/panel-discussion.jpg",
+];
+
+const firstVisitImages = [
+  "/images/clinic-waiting.jpg",
+  "/images/clinic-reception-desk.jpg",
+  "/images/clinic-consult-room.jpg",
+  "/images/clinic-exam-room.jpg",
+  "/images/dr-portrait-desk.jpg",
+];
+
+const contactImages = [
+  "/images/clinic-entrance.jpg",
+  "/images/clinic-signboard.jpg",
+  "/images/mall-corridor.jpg",
+  "/images/clinic-waiting.jpg",
+  "/images/clinic-consult-room.jpg",
+  "/images/clinic-exam-room.jpg",
+];
+
+function legalPriority(slug: string): number {
+  if (slug === "/editorial-policy/" || slug === "/patient-rights/") return 0.4;
+  return 0.2;
+}
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const realPosts = posts.filter((post) => !post.draft && post.slug !== "example-post-blueprint");
+
+  return [
+    entry({
+      path: "/",
+      lastModified: STATIC_CONTENT_REVIEWED,
+      changeFrequency: "monthly",
+      priority: 1,
+      images: homeImages,
+    }),
+    entry({
+      path: "/services/",
+      lastModified: latestGuideReview,
+      changeFrequency: "monthly",
+      priority: 0.9,
+    }),
+    entry({
+      path: "/about-us/",
+      lastModified: STATIC_CONTENT_REVIEWED,
+      changeFrequency: "monthly",
+      priority: 0.8,
+      images: aboutImages,
+    }),
+    entry({
+      path: "/first-visit/",
+      lastModified: STATIC_CONTENT_REVIEWED,
+      changeFrequency: "monthly",
+      priority: 0.8,
+      images: firstVisitImages,
+    }),
+    entry({
+      path: "/contact/",
+      lastModified: STATIC_CONTENT_REVIEWED,
+      changeFrequency: "weekly",
+      priority: 0.8,
+      images: contactImages,
+    }),
+    entry({
+      path: "/faq/",
+      lastModified: latestGuideReview,
+      changeFrequency: "monthly",
+      priority: 0.7,
+    }),
+    entry({
+      path: "/blog/",
+      lastModified: STATIC_CONTENT_REVIEWED,
+      changeFrequency: "weekly",
+      priority: realPosts.length ? 0.6 : 0.3,
+    }),
+    ...guides.map((guide) =>
+      entry({
+        path: guide.slug,
+        lastModified: isoDate(guide.reviewed),
+        changeFrequency: "yearly",
+        priority: 0.9,
+        images: guide.hero.photo ? [guide.hero.photo.src] : [],
+      }),
+    ),
+    ...realPosts.map((post) =>
+      entry({
+        path: `/blog/${post.slug}/`,
+        lastModified: post.updated ?? post.published,
+        changeFrequency: "monthly",
+        priority: 0.7,
+      }),
+    ),
+    ...legalDocs.map((doc) =>
+      entry({
+        path: doc.slug,
+        lastModified: site.legalLastUpdated,
+        changeFrequency: "yearly",
+        priority: legalPriority(doc.slug),
+      }),
+    ),
+  ];
+}

@@ -1,0 +1,13 @@
+/* TEAM */
+Doctor: Dr. Dharna Gupta, MBBS, DGO, DNB, MNAMS, FMAS, FICOG, CIMP
+Clinic: Women Care Clinic, Sector 22, Dwarka, New Delhi
+Site responsibility: Women Care Clinic
+
+/* SITE */
+Standards: HTML5, CSS, JavaScript, Next.js
+Accessibility aim: WCAG 2.2 AA
+Editorial policy: /editorial-policy/
+Privacy notice: /privacy-policy/
+
+/* NOTE */
+Medical content on this website is reviewed by Dr. Dharna Gupta before publication. It is general health education and does not replace a consultation.

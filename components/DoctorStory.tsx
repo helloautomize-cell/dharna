@@ -272,7 +272,7 @@ export function DoctorStory() {
               <footer className="mt-3 text-[0.9rem] text-panel-ink/70">Dr. Dharna Gupta, writing on LinkedIn</footer>
             </blockquote>
             <dl className="mt-10 grid grid-cols-2 gap-6 border-t border-white/10 pt-8 sm:grid-cols-4">
-              <div><dt className="sr-only">Years in practice</dt><dd className="display text-[2.8rem] leading-none text-white"><CountUp to={site.doctor.experienceYears} />+</dd><p className="mt-1 text-[0.88rem] text-panel-ink/70">years in practice</p></div>
+              <div><dt className="sr-only">Years in obstetrics and gynaecology</dt><dd className="display text-[2.8rem] leading-none text-white"><CountUp to={site.doctor.experienceYears} />+</dd><p className="mt-1 text-[0.88rem] text-panel-ink/70">years in obstetrics and gynaecology</p></div>
               <div><dt className="sr-only">Clinic founded</dt><dd className="display text-[2.8rem] leading-none text-white"><CountUp to={2017} duration={1600} /></dd><p className="mt-1 text-[0.88rem] text-panel-ink/70">clinic founded</p></div>
               <div><dt className="sr-only">Places of care</dt><dd className="display text-[2.8rem] leading-none text-white"><CountUp to={2} /></dd><p className="mt-1 text-[0.88rem] text-panel-ink/70">places of care</p></div>
               <div><dt className="sr-only">Registration</dt><dd className="display text-[2.8rem] leading-none text-white">DMC</dd><p className="mt-1 text-[0.88rem] text-panel-ink/70">reg. no. {site.doctor.registration.number}</p></div>

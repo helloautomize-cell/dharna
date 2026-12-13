@@ -89,7 +89,11 @@ export function TreatmentGuide({ g, related = [] }: { g: Guide; related?: Relate
             <p className="eyebrow mt-8">{g.hero.eyebrow}</p>
             <h1 className="display mt-4 text-[clamp(2.8rem,1.6rem+4.4vw,5.4rem)] leading-[0.98]">{g.hero.h1} <span className="accent">{g.hero.accent}</span></h1>
             <p className="mt-6 max-w-[34rem] text-[1.12rem] leading-relaxed text-ink-2">{g.hero.lede}</p>
-            <div className="mt-8 flex flex-wrap gap-3">
+            <aside aria-label="In short" className="mt-6 max-w-[34rem] rounded-[1.5rem] border-l-4 border-teal-700 bg-white/85 p-5 ring-1 ring-line">
+              <p className="font-mono text-[0.68rem] uppercase tracking-[0.16em] text-accent">In short</p>
+              <p className="mt-2 text-[1rem] leading-[1.7] text-ink">{g.inShort}</p>
+            </aside>
+            <div className="mt-7 flex flex-wrap gap-3">
               <a href={askAbout(g.cta.topic)} target="_blank" rel="noopener" className="btn btn-primary">Ask Dr. Gupta on WhatsApp</a>
               <a href="#journey" className="btn btn-ghost">See the steps</a>
             </div>
@@ -208,6 +212,17 @@ export function TreatmentGuide({ g, related = [] }: { g: Guide; related?: Relate
                 </div>
               ))}
             </div>
+            <div className="mt-8 border-t border-line pt-6">
+              <h3 className="display text-[1.45rem] leading-tight">{g.explorer.eyebrow} at a glance</h3>
+              <dl className="mt-5 grid gap-x-8 gap-y-5 md:grid-cols-2">
+                {g.explorer.items.map((item) => (
+                  <div key={`summary-${item.key}`}>
+                    <dt className="font-semibold text-ink">{item.name}</dt>
+                    <dd className="mt-1 text-[0.95rem] leading-relaxed text-ink-2">{item.what}</dd>
+                  </div>
+                ))}
+              </dl>
+            </div>
           </Section>
 
           {g.deep && (
@@ -260,7 +275,21 @@ export function TreatmentGuide({ g, related = [] }: { g: Guide; related?: Relate
               </div>
             </div>
             {/* all steps in the HTML for readers without JavaScript and for search */}
-            <ol className="sr-only">{g.journey.steps.map((j) => <li key={j.h}>{j.when}: {j.h}. {j.p}</li>)}</ol>
+            <div className="mt-8 border-t border-line pt-6">
+              <h3 className="display text-[1.45rem] leading-tight">All steps at a glance</h3>
+              <ol className="mt-5 grid gap-x-8 gap-y-5 md:grid-cols-2">
+                {g.journey.steps.map((j, i) => (
+                  <li key={`${j.when}-${j.h}`} className="flex gap-4">
+                    <span className="mt-0.5 grid h-8 w-8 shrink-0 place-items-center rounded-full bg-teal-50 font-mono text-[0.72rem] font-semibold text-teal-800">{i + 1}</span>
+                    <div>
+                      <p className="font-mono text-[0.68rem] uppercase tracking-[0.14em] text-accent">{j.when}</p>
+                      <h4 className="mt-1 text-[1.04rem] font-semibold leading-snug">{j.h}</h4>
+                      <p className="mt-1 text-[0.94rem] leading-relaxed text-ink-2">{j.p}</p>
+                    </div>
+                  </li>
+                ))}
+              </ol>
+            </div>
           </Section>
 
           <Section id="timeline" n={n("timeline")} eyebrow="Over time" title={g.timeline.title} accent={g.timeline.accent}>
@@ -280,7 +309,20 @@ export function TreatmentGuide({ g, related = [] }: { g: Guide; related?: Relate
                 ))}
               </ul>
             </div>
-            <dl className="sr-only">{g.timeline.stages.map((s) => <div key={s.h}><dt>{s.h}</dt><dd>{s.items.join(". ")}</dd></div>)}</dl>
+            <div className="mt-8 border-t border-line pt-6">
+              <h3 className="display text-[1.45rem] leading-tight">Every stage at a glance</h3>
+              <ol className="mt-5 space-y-4">
+                {g.timeline.stages.map((s, i) => (
+                  <li key={s.h} className="grid gap-2 sm:grid-cols-[150px_1fr]">
+                    <div className="flex items-baseline gap-3">
+                      <span className="font-mono text-[0.7rem] uppercase tracking-[0.14em] text-accent">{String(i + 1).padStart(2, "0")}</span>
+                      <h4 className="text-[1.02rem] font-semibold leading-snug">{s.h}</h4>
+                    </div>
+                    <p className="text-[0.94rem] leading-relaxed text-ink-2">{s.items.join(". ")}</p>
+                  </li>
+                ))}
+              </ol>
+            </div>
           </Section>
 
           <Section id="risks" n={n("risks")} eyebrow="Honest answers" title={g.risks.title} accent={g.risks.accent}>

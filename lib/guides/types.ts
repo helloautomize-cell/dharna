@@ -9,6 +9,7 @@ export type Guide = {
   metaTitle: string;
   description: string;
   reviewed: string;
+  inShort: string;
   hero: { eyebrow: string; h1: string; accent: string; lede: string; visual: "ports" | "art"; photo?: { src: string; alt: string } };
   facts: Fact[];
   factsNote?: string;

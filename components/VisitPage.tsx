@@ -155,6 +155,21 @@ function GettingHere() {
             <RouteDiagram active={routes[k].k} className="w-full drop-shadow-[0_30px_50px_rgba(2,62,62,.12)]" />
           </div>
         </div>
+        <div className="mt-12 border-t border-line pt-8">
+          <h3 className="display text-[1.6rem] leading-tight">All route options at a glance</h3>
+          <div className="mt-6 grid gap-7 md:grid-cols-3">
+            {routes.map((r) => (
+              <div key={`${r.k}-summary`}>
+                <p className="font-mono text-[0.68rem] uppercase tracking-[0.14em] text-accent">{r.label}</p>
+                <h4 className="mt-1 text-[1.05rem] font-semibold leading-snug">{r.h}</h4>
+                <p className="mt-2 text-[0.95rem] leading-relaxed text-ink-2">{r.p}</p>
+                <ul className="mt-3 space-y-1.5 text-[0.92rem] leading-relaxed text-ink-2">
+                  {r.tips.map((tip) => <li key={tip} className="flex gap-2"><span aria-hidden="true" className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-teal-600" />{tip}</li>)}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </div>
         <div className="mt-14 grid gap-6 lg:grid-cols-12">
           <div className="lg:col-span-8" data-reveal><LazyMap /></div>
           <div className="flex flex-col gap-4 lg:col-span-4">
@@ -196,6 +211,17 @@ function Areas() {
                 </div>
               ))}
             </div>
+          </div>
+          <div className="mt-10 border-t border-line pt-8">
+            <h3 className="display text-[1.6rem] leading-tight">Directions from each area at a glance</h3>
+            <dl className="mt-6 grid gap-x-8 gap-y-5 md:grid-cols-2">
+              {areas.map((a) => (
+                <div key={`${a.k}-summary`}>
+                  <dt className="font-semibold text-ink">{a.name}</dt>
+                  <dd className="mt-1 text-[0.95rem] leading-relaxed text-ink-2">{a.p}</dd>
+                </div>
+              ))}
+            </dl>
           </div>
         </div>
       </div>
@@ -254,6 +280,12 @@ function Wayfinding() {
                 </li>
               ))}
             </ol>
+            <div className="mt-8 border-t border-line pt-6">
+              <h3 className="display text-[1.5rem] leading-tight">Every step at a glance</h3>
+              <ol className="mt-4 space-y-3 text-[0.95rem] leading-relaxed text-ink-2">
+                {wayfinding.map((x, j) => <li key={`${x.h}-summary`} className="flex gap-3"><span className="font-mono text-[0.78rem] text-accent">{String(j + 1).padStart(2, "0")}</span><span><b className="font-semibold text-ink">{x.h}.</b> {x.p}</span></li>)}
+              </ol>
+            </div>
           </div>
           <div className="lg:col-span-7">
             <div className="relative aspect-[4/3] overflow-hidden rounded-[2.4rem] bg-teal-50 shadow-[0_50px_90px_-50px_rgba(2,62,62,.55)]">

@@ -73,7 +73,7 @@ export function Hero() {
 }
 
 const marqueeItems: [string, string][] = [
-  ["20+ years of", "practice"],
+  ["20+ years in", "obstetrics and gynaecology"],
   ["DNB", "examiner"],
   ["Associate Director,", "Venkateshwar Hospital"],
   ["Laparoscopic and", "robotic surgery"],

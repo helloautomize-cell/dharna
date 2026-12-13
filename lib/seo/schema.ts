@@ -75,6 +75,7 @@ const languages = ["en-IN", "hi"];
 const areasServed = localAreas.map((name) => ({ "@type": "Place", name }));
 const email = `${site.email.user}@${site.email.host}`;
 const clinicMapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(site.mapsQuery)}`;
+const hospitalMapUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${site.hospital.name}, ${site.hospital.address} ${site.hospital.postcode}`)}`;
 
 const doctorSameAs = [...site.doctor.sameAs, site.hospital.doctorProfileUrl];
 const clinicSameAs = site.clinicSameAs;
@@ -262,6 +263,7 @@ export function hospitalNode(): JsonObject {
     url: site.hospital.url,
     telephone: site.phones[1].tel,
     address: hospitalAddress,
+    hasMap: hospitalMapUrl,
     medicalSpecialty: ["Obstetric", "Gynecologic"],
     availableService: guides
       .filter((guide) => hospitalServiceSegments.has(guideSegment(guide.slug)))
@@ -474,6 +476,7 @@ export function guideSchemaNodes(guide: Guide): JsonObject[] {
       topics,
       lastReviewed: isoDate(guide.reviewed),
       citations: guide.sources,
+      extra: { abstract: guide.inShort },
     }),
     ...topics,
     faqNode(url, guide.faqs, { dateModified: isoDate(guide.reviewed) }),

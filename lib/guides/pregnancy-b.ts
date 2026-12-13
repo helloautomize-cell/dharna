@@ -10,7 +10,8 @@ export const painless: Guide = {
   metaTitle: "Labour pain relief in Dwarka",
   description: "Labour pain relief in Dwarka: how an epidural works, when it is given, other options, recovery and honest risks with Dr. Dharna Gupta.",
   reviewed: R,
-  hero: { eyebrow: "Birth · a patient guide", h1: "Labour pain relief,", accent: "your choice.", lede: "What an epidural is, how it feels, when you can have one, and the honest risks, so you can decide calmly long before the day.", visual: "art", photo: { src: "/images/dr-portrait-desk.jpg", alt: "Dr. Dharna Gupta at her clinic desk" } },
+  inShort: "An epidural is a commonly used and effective form of pain relief in labour. A thin tube in the lower back numbs pain while you stay awake and able to push. It is a choice, and the anaesthesia team checks beforehand whether it is safe for you.",
+  hero: { eyebrow: "Labour pain relief in Dwarka · a patient guide", h1: "Labour pain relief,", accent: "your choice.", lede: "What an epidural is, how it feels, when you can have one, and the honest risks, so you can decide calmly long before the day.", visual: "art", photo: { src: "/images/dr-portrait-desk.jpg", alt: "Dr. Dharna Gupta at her clinic desk" } },
   facts: [
     { k: "Takes effect in", v: "20 to 30 min", s: "after it is set up" },
     { k: "Given by", v: "Anaesthetist", s: "with the obstetric team" },
@@ -100,7 +101,8 @@ export const postnatal: Guide = {
   metaTitle: "Postnatal care in Dwarka",
   description: "Postnatal care in Dwarka after vaginal or caesarean birth: healing, feeding, mood, warning signs, contraception and follow-up.",
   reviewed: R,
-  hero: { eyebrow: "After birth · a patient guide", h1: "The first weeks,", accent: "for you too.", lede: "Your baby gets plenty of attention. This guide is about you: how your body heals, what is normal, how you might feel, and when to call.", visual: "art", photo: { src: "/images/clinic-reception-desk.jpg", alt: "Reception at Women Care Clinic" } },
+  inShort: "Postnatal care is about the mother's recovery after birth, not only the baby. Bleeding, tiredness, soreness, feeding problems and emotional ups and downs are common at first. A six-week check reviews healing, mood, contraception and any pregnancy-related conditions.",
+  hero: { eyebrow: "Postnatal care in Dwarka · a patient guide", h1: "The first weeks,", accent: "for you too.", lede: "Your baby gets plenty of attention. This guide is about you: how your body heals, what is normal, how you might feel, and when to call.", visual: "art", photo: { src: "/images/clinic-reception-desk.jpg", alt: "Reception at Women Care Clinic" } },
   facts: [
     { k: "Bleeding", v: "Up to 6 weeks", s: "getting lighter over time" },
     { k: "Postnatal check", v: "6 to 8 weeks", s: "for you, not only the baby" },
@@ -181,7 +183,8 @@ export const loss: Guide = {
   metaTitle: "Care after pregnancy loss in Dwarka",
   description: "Care after miscarriage or pregnancy loss in Dwarka: treatment choices, recovery, tests after repeated losses and next-pregnancy support.",
   reviewed: R,
-  hero: { eyebrow: "Pregnancy loss · a patient guide", h1: "Gentle care,", accent: "at your pace.", lede: "Losing a pregnancy is common, and it is never something you caused. This guide explains what happens next, the choices you have, and the support available.", visual: "art" },
+  inShort: "Miscarriage is common and is almost never caused by anything you did or did not do. Depending on the scan and your health, care can involve waiting, medicines or a short procedure. Emotional support and time to decide are part of care.",
+  hero: { eyebrow: "Pregnancy loss care in Dwarka · a patient guide", h1: "Gentle care,", accent: "at your pace.", lede: "Losing a pregnancy is common, and it is never something you caused. This guide explains what happens next, the choices you have, and the support available.", visual: "art" },
   facts: [
     { k: "How common", v: "About 1 in 8", s: "known pregnancies end in miscarriage" },
     { k: "Most happen", v: "Before 12 weeks", s: "the first trimester" },
@@ -189,7 +192,7 @@ export const loss: Guide = {
     { k: "Tests after", v: "3 losses", s: "or sooner in some cases" },
   ],
   intro: {
-    title: "Understanding", accent: "pregnancy loss.",
+    title: "What is", accent: "pregnancy loss?",
     paras: [
       "A miscarriage is the loss of a pregnancy before 24 weeks, and most happen in the first 12 weeks. About one in eight known pregnancies end this way. Most early miscarriages happen because the pregnancy did not develop as it should, often because of a chance chromosome problem. They are not caused by work, exercise, sex, travel or something you ate.",
       "Other kinds of loss include an ectopic pregnancy, which grows outside the womb, and a molar pregnancy, where the placenta develops abnormally. Each needs specific care, and Dr. Dharna Gupta will explain what has happened in your case clearly and kindly.",
@@ -268,7 +271,8 @@ export const pcos: Guide = {
   metaTitle: "PCOS treatment in Dwarka",
   description: "PCOS care in Dwarka for irregular periods, acne, weight, hair growth and fertility, with long-term health checks and treatment options.",
   reviewed: R,
-  hero: { eyebrow: "Periods and hormones · a patient guide", h1: "PCOS,", accent: "looked at as a whole.", lede: "Irregular periods, acne, hair growth, weight and fertility are connected in PCOS. Here is how it is diagnosed and how each part is managed.", visual: "art", photo: { src: "/images/teaching-laptop.jpg", alt: "Dr. Dharna Gupta preparing a teaching session" } },
+  inShort: "PCOS is a hormone condition that can cause irregular periods, acne, extra hair growth, weight gain and difficulty ovulating. Diagnosis uses symptoms, examination, blood tests and sometimes ultrasound. Treatment focuses on the symptoms and plans that matter to you, including skin, periods, fertility and long-term health.",
+  hero: { eyebrow: "PCOS care in Dwarka · a patient guide", h1: "PCOS,", accent: "looked at as a whole.", lede: "Irregular periods, acne, hair growth, weight and fertility are connected in PCOS. Here is how it is diagnosed and how each part is managed.", visual: "art", photo: { src: "/images/teaching-laptop.jpg", alt: "Dr. Dharna Gupta preparing a teaching session" } },
   facts: [
     { k: "Diagnosis", v: "2 of 3", s: "signs, after other causes are ruled out" },
     { k: "First step", v: "Lifestyle", s: "even 5% weight loss can help" },

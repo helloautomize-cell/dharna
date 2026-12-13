@@ -10,5 +10,7 @@ export const localAreas = [
   "Sagarpur",
   "Mahavir Enclave",
   "New Delhi",
+  "Delhi",
+  "Gurugram",
   "Delhi NCR",
 ] as const;

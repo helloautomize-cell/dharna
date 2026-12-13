@@ -96,7 +96,7 @@ export const firstVisitFaqs = [
 
 export const routes = [
   { k: "metro", label: "By metro", icon: "path", h: "Dwarka Sector 8 or Sector 21", p: "The nearest stations are Dwarka Sector 8 on the Blue Line and Dwarka Sector 21 on the Blue and Orange (Airport) lines, each about a 10 to 15 minute walk. An e-rickshaw from either station is a short ride. Ask for Manish Global Mall, Sector 22.", tips: ["From Janakpuri or Uttam Nagar: Blue Line to Dwarka Sector 8", "From Palam: Magenta Line to Janakpuri West, then Blue Line", "From the airport side: Orange Line to Dwarka Sector 21", "From Najafgarh: Grey Line to Dwarka, then Blue Line"] },
-  { k: "car", label: "By car", icon: "pin", h: "Drive to Manish Global Mall", p: "Use Google Maps directions to Manish Global Mall, Sector 22, Dwarka. The mall is opposite Mount Carmel School. From Gurugram, the Dwarka Expressway side is usually the easiest approach.", tips: ["Set your maps to Women Care Clinic, Dr. Dharna Gupta", "Landmark: opposite Mount Carmel School", "Covered visitor parking is available at the mall"] },
+  { k: "car", label: "By car", icon: "pin", h: "Drive to Manish Global Mall", p: "Use Google Maps directions to Manish Global Mall, Sector 22, Dwarka. The mall is opposite Mount Carmel School. From Gurugram, the Dwarka Expressway side is usually a straightforward approach.", tips: ["Set your maps to Women Care Clinic, Dr. Dharna Gupta", "Landmark: opposite Mount Carmel School", "Covered visitor parking is available at the mall"] },
   { k: "cab", label: "Cab or auto", icon: "phone", h: "Tell the driver", p: "Ask for Manish Global Mall, Sector 22, Dwarka, opposite Mount Carmel School. Most drivers in Dwarka know the mall. You will be dropped close to the entrance.", tips: ["Share the clinic location from Google Maps with your driver", "Ask to be dropped at the main mall entrance", "The clinic is on the first floor, shop F-10"] },
 ] as const;
 
@@ -150,10 +150,13 @@ export const glossary = [
 export const areas = [
   { k: "dwarka", name: "Dwarka sectors", p: "From most Dwarka sectors, the clinic is a short auto or e-rickshaw ride. Ask for Manish Global Mall, Sector 22, opposite Mount Carmel School. From sectors along the Blue Line, the metro to Dwarka Sector 8 or Sector 21 is often quicker in evening traffic." },
   { k: "palam", name: "Palam", p: "Take the Magenta Line from Palam to Janakpuri West, change to the Blue Line towards Dwarka Sector 21, and get off at Dwarka Sector 8. By road, the drive along Palam Dabri Road and into Dwarka is usually straightforward outside peak hours." },
+  { k: "dabri", name: "Dabri", p: "From Dabri Mor Janakpuri South station, take the Magenta Line to Janakpuri West, change to the Blue Line towards Dwarka Sector 21, and get off at Dwarka Sector 8. By road, come along Palam Dabri Road and continue into Dwarka towards Sector 22." },
+  { k: "sagarpur", name: "Sagarpur", p: "Dashrath Puri station is often the most convenient metro for Sagarpur. Take the Magenta Line to Janakpuri West, change to the Blue Line towards Dwarka Sector 21, and get off at Dwarka Sector 8. A cab or auto directly to Manish Global Mall is also simple." },
+  { k: "mahavir", name: "Mahavir Enclave", p: "Dashrath Puri and Palam are useful nearby metro stations, depending on which side of Mahavir Enclave you start from. Take the Magenta Line to Janakpuri West, then the Blue Line to Dwarka Sector 8. By road, Palam Dabri Marg connects towards Dwarka." },
   { k: "uttam", name: "Uttam Nagar", p: "Uttam Nagar East and West are on the Blue Line. Ride towards Dwarka Sector 21 and get off at Dwarka Sector 8. By road, follow Najafgarh Road and turn into Dwarka towards Sector 22." },
   { k: "janakpuri", name: "Janakpuri", p: "Janakpuri East and West are on the Blue Line. Travel towards Dwarka Sector 21 and get off at Dwarka Sector 8, then take a short e-rickshaw ride to Manish Global Mall." },
   { k: "najafgarh", name: "Najafgarh", p: "Take the Grey Line from Najafgarh to Dwarka, then the Blue Line towards Dwarka Sector 21, getting off at Dwarka Sector 8. By car or cab, come in via Dwarka and head for Sector 22." },
-  { k: "gurugram", name: "Gurugram", p: "By road, the Dwarka Expressway side is usually the easiest way in. If you prefer the metro, reach Dwarka Sector 21 on the Orange (Airport) Line and take a short ride from there. Allow extra time on weekday evenings." },
+  { k: "gurugram", name: "Gurugram", p: "By road, the Dwarka Expressway side is usually a straightforward way in. If you prefer the metro, reach Dwarka Sector 21 on the Orange (Airport) Line and take a short ride from there. Allow extra time on weekday evenings." },
 ] as const;
 
 export const whichPlace = {
@@ -176,6 +179,9 @@ export const hospitalStay = [
 
 export const moreVisitFaqs = [
   { q: "Can I walk in without booking?", a: "You can, but booked patients are seen first, so you may have to wait. Messaging on WhatsApp before you come is the quickest way to get a time." },
+  { q: "How do I reach the clinic from Janakpuri or Uttam Nagar?", a: "Take the Blue Line towards Dwarka Sector 21 and get off at Dwarka Sector 8. Manish Global Mall in Sector 22 is then a short walk or e-rickshaw ride." },
+  { q: "How do I reach the clinic from Palam, Dabri or Sagarpur?", a: "Use the Magenta Line to Janakpuri West, then change to the Blue Line towards Dwarka Sector 21 and get off at Dwarka Sector 8. By road, Palam Dabri Road connects towards Dwarka." },
+  { q: "Can I come to the clinic from Gurugram?", a: "Yes. By road, the Dwarka Expressway side is usually a straightforward approach. By metro, reach Dwarka Sector 21 on the Orange Line and take a short ride from there." },
   { q: "Is the clinic open on Sundays?", a: "On Sundays Dr. Gupta sees patients from 11:30 am to 12:30 pm by appointment only. Message ahead to book a Sunday slot." },
   { q: "Is there parking?", a: "Yes. Manish Global Mall has covered visitor parking, listed on the ground floor. Evening spaces can fill quickly, so leave a little extra time." },
   { q: "When is the clinic least busy?", a: "Early in the session, around 6:30 pm, is usually quieter. Booking ahead on WhatsApp is the best way to avoid a wait on any day." },

@@ -9,7 +9,8 @@ export const fibroids: Guide = {
   metaTitle: "Fibroids treatment in Dwarka",
   description: "Fibroids, adenomyosis and heavy periods explained: symptoms, ultrasound, medicines, uterus-preserving options and when surgery is needed.",
   reviewed: R,
-  hero: { eyebrow: "Fibroids, adenomyosis and heavy bleeding · a patient guide", h1: "Fibroids found?", accent: "Here is what it means.", lede: "Most fibroids never need an operation. This guide explains what fibroids and adenomyosis are, which tests help, and how the options for treatment compare, from watching to medicines to surgery.", visual: "art", photo: { src: "/images/dr-corridor-arms.jpg", alt: "Dr. Dharna Gupta in a white coat at Venkateshwar Hospital" } },
+  inShort: "Fibroids are non-cancerous growths of the womb, and many cause no symptoms. Heavy bleeding, pain, pressure or fertility problems are reasons to treat them. Options range from watching and medicines to uterus-preserving procedures or surgery, depending on your symptoms and pregnancy plans.",
+  hero: { eyebrow: "Fibroids and heavy bleeding in Dwarka · a patient guide", h1: "Fibroids found?", accent: "Here is what it means.", lede: "Most fibroids never need an operation. This guide explains what fibroids and adenomyosis are, which tests help, and how the options for treatment compare, from watching to medicines to surgery.", visual: "art", photo: { src: "/images/dr-corridor-arms.jpg", alt: "Dr. Dharna Gupta in a white coat at Venkateshwar Hospital" } },
   facts: [
     { k: "How common", v: "Very", s: "many women have fibroids by their 50s" },
     { k: "Symptoms", v: "Often none", s: "many are found by chance on a scan" },
@@ -128,7 +129,8 @@ export const endometriosis: Guide = {
   metaTitle: "Endometriosis treatment in Dwarka",
   description: "Endometriosis and severe period pain care in Dwarka: symptoms, diagnosis, medicines, keyhole surgery, fertility and long-term support.",
   reviewed: R,
-  hero: { eyebrow: "Endometriosis and pelvic pain · a patient guide", h1: "Period pain that stops your life", accent: "is worth a closer look.", lede: "Endometriosis is common and often missed for years. This guide explains the symptoms, how it is found, and how medicines and keyhole surgery help, including when you want a baby.", visual: "art", photo: { src: "/images/lecture-endometriosis.jpg", alt: "Dr. Dharna Gupta giving a lecture on endometriosis to doctors" } },
+  inShort: "Endometriosis happens when tissue similar to the womb lining grows outside the womb. It can cause severe period pain, pain during sex, bowel or bladder symptoms and difficulty conceiving. Medicines can control symptoms; keyhole surgery can confirm and treat it when needed.",
+  hero: { eyebrow: "Endometriosis care in Delhi · a patient guide", h1: "Period pain that stops your life", accent: "is worth a closer look.", lede: "Endometriosis is common and often missed for years. This guide explains the symptoms, how it is found, and how medicines and keyhole surgery help, including when you want a baby.", visual: "art", photo: { src: "/images/lecture-endometriosis.jpg", alt: "Dr. Dharna Gupta giving a lecture on endometriosis to doctors" } },
   facts: [
     { k: "How common", v: "About 1 in 10", s: "women of reproductive age (WHO)" },
     { k: "Diagnosis", v: "Often late", s: "years of pain before a name is given" },

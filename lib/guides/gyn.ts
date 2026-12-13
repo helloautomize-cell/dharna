@@ -10,7 +10,8 @@ export const hysteroscopy: Guide = {
   metaTitle: "Hysteroscopy in Dwarka",
   description: "Hysteroscopy in Dwarka: why it is done, how it feels, recovery, risks and treatment of polyps, fibroids, septum or scar tissue.",
   reviewed: R,
-  hero: { eyebrow: "Surgery · a patient guide", h1: "A look inside the womb,", accent: "with no cut.", lede: "A hysteroscopy uses a thin camera passed through the cervix to see and treat problems inside the womb. Here is why it is done, how it feels and what recovery is like.", visual: "art", photo: { src: "/images/dr-studio-smile.jpg", alt: "Dr. Dharna Gupta in her white coat" } },
+  inShort: "Hysteroscopy uses a thin camera through the cervix to look inside the womb, without any cut. It can find and often treat polyps, some fibroids, scar tissue or a septum. Most women go home the same day.",
+  hero: { eyebrow: "Hysteroscopy in Dwarka · a patient guide", h1: "A look inside the womb,", accent: "with no cut.", lede: "A hysteroscopy uses a thin camera passed through the cervix to see and treat problems inside the womb. Here is why it is done, how it feels and what recovery is like.", visual: "art", photo: { src: "/images/dr-studio-smile.jpg", alt: "Dr. Dharna Gupta in her white coat" } },
   facts: [
     { k: "Cuts", v: "None", s: "through the natural opening" },
     { k: "Takes", v: "10 to 30 min", s: "depending on what is done" },
@@ -95,7 +96,8 @@ export const robotic: Guide = {
   metaTitle: "Robot-assisted surgery in Delhi",
   description: "Robot-assisted gynaecological surgery in Delhi: how it works, who it may help, comparison with laparoscopy, recovery and risks.",
   reviewed: R,
-  hero: { eyebrow: "Surgery · a patient guide", h1: "Robotic surgery,", accent: "the surgeon in control.", lede: "A robot does not operate on its own. It holds fine instruments that the surgeon moves from a console. Here is when that helps, and when standard keyhole surgery is just as good.", visual: "art", photo: { src: "/images/robotic-console-open.jpg", alt: "Dr. Dharna Gupta at an open robotic surgery console" } },
+  inShort: "Robot-assisted surgery is keyhole surgery where the surgeon controls fine instruments from a console. The robot does not operate by itself. It can help in complex surgery or tight spaces, but standard laparoscopy is equally appropriate for many operations.",
+  hero: { eyebrow: "Robot-assisted surgery in Delhi · a patient guide", h1: "Robotic surgery,", accent: "the surgeon in control.", lede: "A robot does not operate on its own. It holds fine instruments that the surgeon moves from a console. Here is when that helps, and when standard keyhole surgery is just as good.", visual: "art", photo: { src: "/images/robotic-console-open.jpg", alt: "Dr. Dharna Gupta at an open robotic surgery console" } },
   facts: [
     { k: "Type", v: "Keyhole", s: "small cuts, like laparoscopy" },
     { k: "View", v: "3D, magnified", s: "with steady, wristed instruments" },
@@ -185,7 +187,8 @@ export const familyPlanning: Guide = {
   metaTitle: "Contraception care in Dwarka",
   description: "Contraception advice in Dwarka: pills, copper and hormonal IUDs, injections, condoms, emergency contraception and sterilisation.",
   reviewed: R,
-  hero: { eyebrow: "Contraception · a patient guide", h1: "The right method,", accent: "for this stage of life.", lede: "There is no single best contraception. Here is how each method works, how well it works in real life, and how to choose what suits you now.", visual: "art" },
+  inShort: "Contraception should fit your health, periods, plans for children and how often you want to think about it. IUDs and implants are reliable long-acting reversible methods, while pills, injections and condoms suit many women. You can change or stop a method when your plans change.",
+  hero: { eyebrow: "Contraception care in Dwarka · a patient guide", h1: "The right method,", accent: "for this stage of life.", lede: "There is no single best contraception. Here is how each method works, how well it works in real life, and how to choose what suits you now.", visual: "art" },
   facts: [
     { k: "Most effective", v: "IUDs", s: "and implants, over 99%" },
     { k: "Copper IUD lasts", v: "5 to 10 years", s: "depending on type" },
@@ -193,7 +196,7 @@ export const familyPlanning: Guide = {
     { k: "Reversible", v: "Almost all", s: "except sterilisation" },
   ],
   intro: {
-    title: "Choosing", accent: "contraception.",
+    title: "How do you choose", accent: "contraception?",
     paras: [
       "Contraception is not one decision for life. What suits you at 22 may not suit you after a baby, while breastfeeding, or in your forties. The right method depends on how well it needs to work, whether you want hormones, how often you want to think about it, your health, and your plans for future children.",
       "Effectiveness matters. Methods that you do not need to remember, such as IUDs, work over 99% of the time. Pills and condoms work very well when used perfectly, but in real life, missed pills and slips mean they are less reliable.",
@@ -272,7 +275,8 @@ export const menopause: Guide = {
   metaTitle: "Menopause care in Dwarka",
   description: "Menopause and midlife care in Dwarka: hot flushes, sleep, mood, HRT choices, non-hormonal care, bone and heart health with Dr. Dharna Gupta.",
   reviewed: R,
-  hero: { eyebrow: "Midlife · a patient guide", h1: "Menopause,", accent: "on your terms.", lede: "Hot flushes, poor sleep, mood changes and changing periods are common in midlife, and they are treatable. Here is what is happening and the choices you have.", visual: "art", photo: { src: "/images/dr-desk-clinic.jpg", alt: "Dr. Dharna Gupta at her desk in Women Care Clinic" } },
+  inShort: "Menopause is confirmed when periods have stopped for a year, but symptoms often begin in perimenopause. Hot flushes, poor sleep, mood changes and vaginal dryness are treatable. Care may include lifestyle measures, hormone therapy or non-hormonal medicines after your risks are reviewed.",
+  hero: { eyebrow: "Menopause care in Dwarka · a patient guide", h1: "Menopause,", accent: "on your terms.", lede: "Hot flushes, poor sleep, mood changes and changing periods are common in midlife, and they are treatable. Here is what is happening and the choices you have.", visual: "art", photo: { src: "/images/dr-desk-clinic.jpg", alt: "Dr. Dharna Gupta at her desk in Women Care Clinic" } },
   facts: [
     { k: "Average age", v: "Mid 40s to 50s", s: "Indian women often earlier" },
     { k: "Diagnosis", v: "From symptoms", s: "usually no blood test after 45" },
@@ -362,7 +366,8 @@ export const screening: Guide = {
   metaTitle: "Women's health check-ups in Dwarka",
   description: "Women's health check-ups in Dwarka: Pap smear, HPV testing and vaccine, breast awareness, blood tests and preventive care by age.",
   reviewed: R,
-  hero: { eyebrow: "Prevention · a patient guide", h1: "Small checks,", accent: "big difference.", lede: "Cervical cancer is one of the few cancers that can largely be prevented. Here is how screening, the HPV vaccine and a yearly check-up keep you ahead.", visual: "art" },
+  inShort: "Cervical screening can find cell changes long before cancer develops. Pap smears or HPV tests are needed every few years from the mid twenties or early thirties, depending on the test. The HPV vaccine lowers risk but does not replace screening.",
+  hero: { eyebrow: "Women's health screening in Dwarka · a patient guide", h1: "Small checks,", accent: "big difference.", lede: "Cervical cancer is one of the few cancers that can largely be prevented. Here is how screening, the HPV vaccine and a yearly check-up keep you ahead.", visual: "art" },
   facts: [
     { k: "HPV vaccine", v: "9 to 14 years", s: "best age, catch-up later" },
     { k: "Screening from", v: "Age 25 to 30", s: "Pap or HPV test" },
@@ -370,7 +375,7 @@ export const screening: Guide = {
     { k: "Takes", v: "5 minutes", s: "and is rarely painful" },
   ],
   intro: {
-    title: "Why", accent: "screening matters.",
+    title: "Why is cervical", accent: "screening important?",
     paras: [
       "Cervical cancer is one of the most common cancers among women in India, but it develops slowly. Long before cancer forms, the cervix shows cell changes that a simple test can find, and these changes can be treated. Most cervical cancers are caused by long lasting infection with high risk types of human papillomavirus (HPV).",
       "Two tools prevent most cases. The HPV vaccine, best given before any sexual contact, protects against the types that cause most cancers. Regular screening with a Pap smear, an HPV test or both finds changes early. India now offers the HPV vaccine to girls through a national programme.",

@@ -53,7 +53,7 @@ function Hero() {
             </p>
             <p className="about-rise mt-2 text-[1rem] text-ink-2" style={{ ["--d" as string]: "260ms" }}>Your doctor, who explains, listens and walks with you.</p>
             <p className="about-rise mt-7 max-w-[36rem] text-[1.12rem] leading-relaxed text-ink-2" style={{ ["--d" as string]: "340ms" }}>
-              Associate Director of Obstetrics and Gynaecology at Venkateshwar Hospital, Dwarka, and founder of Women Care Clinic. For more than 20 years she has cared for women through pregnancy, surgery and midlife, with one aim: helping women understand their health and make informed decisions.
+              Associate Director of Obstetrics and Gynaecology at Venkateshwar Hospital, Dwarka, and founder of Women Care Clinic. For more than 20 years, including training, residency and consultant practice, she has cared for women through pregnancy, surgery and midlife, with one aim: helping women understand their health and make informed decisions.
             </p>
             <div className="about-rise mt-9 flex flex-wrap gap-3" style={{ ["--d" as string]: "420ms" }}>
               <a href={bookUrl} target="_blank" rel="noopener" className="btn btn-primary btn-split">Book a consultation <span className="orb"><Icon name="arrow" size={18} duo="none" /></span></a>
@@ -545,7 +545,7 @@ function Elsewhere() {
                 <div><p className="display text-[1.5rem] leading-tight">{site.doctor.name}</p><p className="text-[0.9rem] text-ink-2">Obstetrician and gynaecologist</p></div>
               </div>
               <dl className="mt-7 divide-y divide-line text-[0.97rem]">
-                {[["Registration", `Delhi Medical Council, Reg. No. ${site.doctor.registration.number}`], ["Qualifications", "MBBS, DGO, DNB (Obstetrics and Gynaecology), MNAMS, FMAS, FICOG, CIMP"], ["Hospital", "Associate Director, Obstetrics and Gynaecology, Venkateshwar Hospital, Dwarka"], ["Clinic", `${site.clinicName}, Sector 22, Dwarka`], ["Experience", "20+ years in obstetrics and gynaecology"]].map(([k, v]) => (
+                {[["Registration", `Delhi Medical Council, Reg. No. ${site.doctor.registration.number}`], ["Qualifications", "MBBS, DGO, DNB (Obstetrics and Gynaecology), MNAMS, FMAS, FICOG, CIMP"], ["Hospital", "Associate Director, Obstetrics and Gynaecology, Venkateshwar Hospital, Dwarka"], ["Clinic", `${site.clinicName}, Sector 22, Dwarka`], ["Experience", "DMC since 2005; 20+ years including training and practice"]].map(([k, v]) => (
                   <div key={k} className="grid grid-cols-[7.5rem_1fr] gap-3 py-3"><dt className="eyebrow !text-[0.64rem] pt-1">{k}</dt><dd>{v}</dd></div>
                 ))}
               </dl>

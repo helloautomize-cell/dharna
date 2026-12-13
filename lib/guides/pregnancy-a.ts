@@ -10,7 +10,8 @@ export const fertility: Guide = {
   metaTitle: "Infertility treatment in Dwarka",
   description: "Infertility evaluation and treatment in Dwarka: tests for both partners, ovulation support, IUI and IVF planning, explained by Dr. Dharna Gupta.",
   reviewed: R,
-  hero: { eyebrow: "Fertility · a patient guide", h1: "Trying for a baby,", accent: "with a clear plan.", lede: "When it is worth seeing a specialist, which tests make sense for both of you, and how treatment usually moves from the simple to the specialised. Written for couples in Dwarka and across Delhi.", visual: "art", photo: { src: "/images/clinic-consult-room.jpg", alt: "A quiet room at Women Care Clinic, Dwarka" } },
+  inShort: "Infertility usually means not becoming pregnant after a year of regular unprotected sex. Couples should be seen earlier if the woman is 35 or older, periods are irregular, or either partner has a known problem. Tests start for both partners, and treatment usually moves from timing and lifestyle to medicines, IUI, surgery or IVF only if needed.",
+  hero: { eyebrow: "Fertility care in Dwarka · a patient guide", h1: "Trying for a baby,", accent: "with a clear plan.", lede: "When it is worth seeing a specialist, which tests make sense for both of you, and how treatment usually moves from the simple to the specialised. Written for couples in Dwarka and across Delhi.", visual: "art", photo: { src: "/images/clinic-consult-room.jpg", alt: "A quiet room at Women Care Clinic, Dwarka" } },
   facts: [
     { k: "See a doctor after", v: "1 year", s: "of trying, if you are under 35" },
     { k: "Sooner if", v: "35 or older", s: "or there is a known problem" },
@@ -98,7 +99,8 @@ export const planning: Guide = {
   metaTitle: "Pre-pregnancy check-up in Dwarka",
   description: "A pre-pregnancy check-up in Dwarka covering folic acid, tests, vaccines, medicines and health conditions before you try for a baby.",
   reviewed: R,
-  hero: { eyebrow: "Before pregnancy · a patient guide", h1: "Getting ready", accent: "before you try.", lede: "A check-up a few months before trying can make pregnancy safer and simpler. Here is what it covers, from folic acid and vaccines to medicines and long term conditions.", visual: "art", photo: { src: "/images/clinic-exam-room.jpg", alt: "Examination room at Women Care Clinic" } },
+  inShort: "A pre-pregnancy check is usually done about three months before trying. It covers folic acid, vaccines, blood tests, medicines and long-term conditions such as diabetes or thyroid disease. Small changes made before conception can make pregnancy safer and simpler.",
+  hero: { eyebrow: "Pre-pregnancy care in Dwarka · a patient guide", h1: "Getting ready", accent: "before you try.", lede: "A check-up a few months before trying can make pregnancy safer and simpler. Here is what it covers, from folic acid and vaccines to medicines and long term conditions.", visual: "art", photo: { src: "/images/clinic-exam-room.jpg", alt: "Examination room at Women Care Clinic" } },
   facts: [
     { k: "Ideal timing", v: "3 months", s: "before you start trying" },
     { k: "Folic acid", v: "Every day", s: "from before conception to 12 weeks" },
@@ -184,7 +186,8 @@ export const antenatal: Guide = {
   metaTitle: "Pregnancy check-ups in Dwarka",
   description: "Pregnancy check-ups in Dwarka: visit schedules, scans, tests, supplements, warning signs and delivery planning with Dr. Dharna Gupta.",
   reviewed: R,
-  hero: { eyebrow: "Pregnancy · a patient guide", h1: "Nine months,", accent: "one calm plan.", lede: "Every visit, scan and test in a healthy pregnancy, what each one is for, and the signs that mean you should call straight away.", visual: "art", photo: { src: "/images/clinic-waiting.jpg", alt: "Waiting area at Women Care Clinic" } },
+  inShort: "Antenatal care is the planned schedule of visits, scans and blood tests during pregnancy. Most healthy pregnancies need regular checks at set weeks, with closer care if a problem appears. Call promptly for bleeding, severe pain, leaking fluid, fever or reduced baby movements.",
+  hero: { eyebrow: "Pregnancy care in Dwarka · a patient guide", h1: "Nine months,", accent: "one calm plan.", lede: "Every visit, scan and test in a healthy pregnancy, what each one is for, and the signs that mean you should call straight away.", visual: "art", photo: { src: "/images/clinic-waiting.jpg", alt: "Waiting area at Women Care Clinic" } },
   facts: [
     { k: "First visit", v: "6 to 10 weeks", s: "or as soon as your test is positive" },
     { k: "Key scans", v: "3 to 4", s: "dating, 11 to 14 weeks, anomaly, growth" },
@@ -273,7 +276,8 @@ export const highRisk: Guide = {
   metaTitle: "High-risk pregnancy care in Dwarka",
   description: "High-risk pregnancy care in Dwarka for diabetes, blood pressure, twins, low placenta, Rh negative pregnancy and previous complications.",
   reviewed: R,
-  hero: { eyebrow: "Pregnancy · a patient guide", h1: "Closer care,", accent: "not more worry.", lede: "A high-risk label means a pregnancy needs a few extra checks, not that something will go wrong. Here is what makes a pregnancy higher risk and how care changes.", visual: "art", photo: { src: "/images/team-obgyn.jpg", alt: "Dr. Dharna Gupta with the obstetrics and gynaecology team at Venkateshwar Hospital" } },
+  inShort: "A high-risk pregnancy means you or the baby need closer monitoring, not that something will go wrong. Causes include high blood pressure, diabetes, twins, thyroid disease, previous complications or age-related risks. Care usually means more visits, scans and planning for birth at hospital.",
+  hero: { eyebrow: "High-risk pregnancy care in Dwarka · a patient guide", h1: "Closer care,", accent: "not more worry.", lede: "A high-risk label means a pregnancy needs a few extra checks, not that something will go wrong. Here is what makes a pregnancy higher risk and how care changes.", visual: "art", photo: { src: "/images/team-obgyn.jpg", alt: "Dr. Dharna Gupta with the obstetrics and gynaecology team at Venkateshwar Hospital" } },
   facts: [
     { k: "Visits", v: "More often", s: "tailored to your condition" },
     { k: "Scans", v: "Extra growth", s: "and blood flow checks" },

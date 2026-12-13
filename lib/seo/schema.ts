@@ -5,6 +5,7 @@ import type { Guide } from "../guides/types";
 import { localAreas } from "./areas";
 import { isoDate, STATIC_CONTENT_REVIEWED } from "./dates";
 import { shortHash, slugify } from "../ids";
+import { videoEmbedUrl, videoForGuide, videoThumbnailUrl } from "../videos";
 import { abs, SITE_URL } from "./url";
 
 type JsonObject = Record<string, any>;
@@ -461,9 +462,33 @@ function topicNodesForGuide(guide: Guide): JsonObject[] {
   }));
 }
 
+function videoNodeForGuide(guide: Guide): JsonObject | undefined {
+  const video = videoForGuide(guide.slug);
+  if (!video) return undefined;
+  const pageUrl = abs(guide.slug);
+  return {
+    "@type": "VideoObject",
+    "@id": `${pageUrl}#video`,
+    url: `${pageUrl}#video`,
+    name: video.youtubeTitle,
+    alternateName: video.displayTitle,
+    description: video.summary,
+    uploadDate: video.uploadDate,
+    duration: video.duration,
+    thumbnailUrl: [videoThumbnailUrl(video)],
+    embedUrl: videoEmbedUrl(video),
+    isPartOf: ref(`${pageUrl}#webpage`),
+    author: ref(IDS.doctor),
+    creator: ref(IDS.doctor),
+    publisher: ref(IDS.organization),
+  };
+}
+
 export function guideSchemaNodes(guide: Guide): JsonObject[] {
   const url = abs(guide.slug);
   const topics = topicNodesForGuide(guide);
+  const video = videoForGuide(guide.slug);
+  const videoNode = videoNodeForGuide(guide);
   const socialImage = abs(`${guide.slug}opengraph-image/`);
   const images = guide.hero.photo ? [socialImage, abs(guide.hero.photo.src)] : [socialImage];
   return [
@@ -476,9 +501,13 @@ export function guideSchemaNodes(guide: Guide): JsonObject[] {
       topics,
       lastReviewed: isoDate(guide.reviewed),
       citations: guide.sources,
-      extra: { abstract: guide.inShort },
+      extra: {
+        abstract: guide.inShort,
+        ...(video ? { video: ref(`${url}#video`) } : {}),
+      },
     }),
     ...topics,
+    ...(videoNode ? [videoNode] : []),
     faqNode(url, guide.faqs, { dateModified: isoDate(guide.reviewed) }),
     breadcrumbNode(url, [
       { name: "Areas of care", url: "/services/" },

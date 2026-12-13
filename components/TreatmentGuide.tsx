@@ -7,7 +7,9 @@ import { site } from "@/lib/site-config";
 import type { Guide } from "@/lib/guides/types";
 import type { Service } from "@/lib/content";
 import { questionAnchor } from "@/lib/ids";
+import { videoForGuide } from "@/lib/videos";
 import { Icon } from "./Icon";
+import { GuideVideo } from "./GuideVideo";
 import { CareDefs, careArt } from "./CareArt";
 import { PortsDiagram, WombMap } from "./GuideArt";
 
@@ -48,8 +50,10 @@ const duo = { rose: "rose", teal: "teal", sand: "sand" } as const;
 export type RelatedCareLink = { slug: string; name: string; line: string; icon: Service["icon"]; tint: Service["tint"] };
 
 export function TreatmentGuide({ g, related = [] }: { g: Guide; related?: RelatedCareLink[] }) {
+  const video = videoForGuide(g.slug);
   const toc = useMemo(() => [
     { id: "what", label: "What it is" },
+    ...(video ? [{ id: "video", label: "Watch" }] : []),
     ...(g.approach ? [{ id: "approach", label: "Dr. Gupta's approach" }] : []),
     ...(g.types ? [{ id: "types", label: g.types.title.replace(/,$/, "") + " " + g.types.accent.replace(/\.$/, "") }] : []),
     { id: "explore", label: g.explorer.eyebrow },
@@ -155,6 +159,12 @@ export function TreatmentGuide({ g, related = [] }: { g: Guide; related?: Relate
               {g.intro.paras.map((p, i) => <p key={i} className={i === 0 ? "first-letter:float-left first-letter:mr-3 first-letter:font-display first-letter:text-[4.2rem] first-letter:leading-[0.85] first-letter:text-accent" : ""}>{p}</p>)}
             </div>
           </Section>
+
+          {video && (
+            <Section id="video" n={n("video")} eyebrow="Watch and read" title="A quick video," accent="then the detail.">
+              <GuideVideo video={video} />
+            </Section>
+          )}
 
           {g.approach && (
             <Section id="approach" n={n("approach")} eyebrow="How she works" title="Dr. Gupta's" accent="approach.">

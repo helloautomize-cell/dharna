@@ -9,6 +9,7 @@ import { localAreas } from "../seo/areas";
 import { isoDate, STATIC_CONTENT_REVIEWED } from "../seo/dates";
 import { markdownPathFor } from "../seo/markdown-path";
 import { abs, SITE_URL } from "../seo/url";
+import { guideVideos, videoForGuide, videoWatchUrl } from "../videos";
 import {
   access,
   afterVisit,
@@ -109,6 +110,7 @@ export function guideMarkdown(guide: Guide): string {
   const url = guide.slug;
   const markdownUrl = markdownPathFor(url);
   const title = heading(guide.hero.h1, guide.hero.accent);
+  const video = videoForGuide(guide.slug);
   return join([
     `# ${title}`,
     `> ${line(guide.description)}`,
@@ -122,6 +124,10 @@ export function guideMarkdown(guide: Guide): string {
     line(guide.inShort),
     "## Guide overview",
     line(guide.hero.lede),
+    video ? `## Watch: ${line(video.displayTitle)}` : "",
+    video ? line(video.summary) : "",
+    video ? bullet(video.points) : "",
+    video ? `Watch on YouTube: ${videoWatchUrl(video)}` : "",
     "## Key facts",
     guide.facts.map((fact) => `- **${line(fact.k)}:** ${line(fact.v)}; ${line(fact.s)}`).join("\n"),
     guide.factsNote ? `*${line(guide.factsNote)}*` : "",
@@ -391,6 +397,8 @@ export function llmsTxt(): string {
       `[All patient questions and answers](${absolute("/faq/")}) and [faq.md](${absolute("/faq.md")})`,
       `[About Dr. Gupta](${absolute("/about-us/")})`,
     ]),
+    "## Short patient education videos",
+    guideVideos.map((video) => `- [${line(video.displayTitle)}](${videoWatchUrl(video)}): embedded on the [${line(guides.find((guide) => guide.slug === video.serviceSlug)?.name ?? "treatment guide")} page](${absolute(video.serviceSlug)}). ${line(video.summary)}`).join("\n"),
     "## Local directions",
     bullet([
       "Nearest metro stations: Dwarka Sector 8 on the Blue Line and Dwarka Sector 21 on the Blue and Airport lines.",

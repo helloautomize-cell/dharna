@@ -5,6 +5,7 @@ import { legalDocs } from "@/lib/legal";
 import { isoDate, STATIC_CONTENT_REVIEWED } from "@/lib/seo/dates";
 import { SITE_URL } from "@/lib/seo/url";
 import { site } from "@/lib/site-config";
+import { videoEmbedUrl, videoForGuide, videoThumbnailUrl, type GuideVideo } from "@/lib/videos";
 
 export const dynamic = "force-static";
 
@@ -16,6 +17,7 @@ type SitemapEntryInput = {
   changeFrequency: ChangeFrequency;
   priority: number;
   images?: string[];
+  videos?: MetadataRoute.Sitemap[number]["videos"];
 };
 
 const latestGuideReview = guides.map((guide) => isoDate(guide.reviewed)).sort().at(-1) ?? STATIC_CONTENT_REVIEWED;
@@ -24,13 +26,28 @@ function absoluteImage(path: string): string {
   return `${SITE_URL}${path}`;
 }
 
-function entry({ path, lastModified, changeFrequency, priority, images = [] }: SitemapEntryInput): MetadataRoute.Sitemap[number] {
+function entry({ path, lastModified, changeFrequency, priority, images = [], videos = [] }: SitemapEntryInput): MetadataRoute.Sitemap[number] {
   return {
     url: `${SITE_URL}${path}`,
     lastModified,
     changeFrequency,
     priority,
     ...(images.length ? { images: images.map(absoluteImage) } : {}),
+    ...(videos.length ? { videos } : {}),
+  };
+}
+
+function videoSitemapEntry(video: GuideVideo): NonNullable<MetadataRoute.Sitemap[number]["videos"]>[number] {
+  return {
+    title: video.youtubeTitle,
+    thumbnail_loc: videoThumbnailUrl(video),
+    description: video.summary,
+    player_loc: videoEmbedUrl(video),
+    duration: video.durationSeconds,
+    publication_date: video.uploadDate,
+    family_friendly: "yes",
+    requires_subscription: "no",
+    live: "no",
   };
 }
 
@@ -122,15 +139,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: realPosts.length ? 0.6 : 0.3,
     }),
-    ...guides.map((guide) =>
-      entry({
+    ...guides.map((guide) => {
+      const video = videoForGuide(guide.slug);
+      return entry({
         path: guide.slug,
         lastModified: isoDate(guide.reviewed),
         changeFrequency: "yearly",
         priority: 0.9,
         images: guide.hero.photo ? [guide.hero.photo.src] : [],
-      }),
-    ),
+        videos: video ? [videoSitemapEntry(video)] : [],
+      });
+    }),
     ...realPosts.map((post) =>
       entry({
         path: `/blog/${post.slug}/`,

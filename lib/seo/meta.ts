@@ -7,6 +7,10 @@ const TITLE_MAX = 60;
 const DESC_MIN = 120;
 const DESC_MAX = 160;
 
+export function isPreviewBuild(): boolean {
+  return process.env.PREVIEW_EXPORT === "1" || process.env.VERCEL_ENV === "preview";
+}
+
 /**
  * Pick a title that fits TITLE_MAX once rendered:
  * 1. use `base` as a plain title so the layout appends the doctor-name suffix;
@@ -97,6 +101,6 @@ export function pageMeta({ title, description, path, type = "website", fallbackT
       description: desc,
       images: [twitterImage],
     },
-    ...(process.env.PREVIEW_EXPORT === "1" ? { robots: { index: false, follow: false } } : {}),
+    ...(isPreviewBuild() ? { robots: { index: false, follow: false } } : {}),
   };
 }

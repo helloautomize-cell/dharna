@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Fraunces, Manrope, IBM_Plex_Mono } from "next/font/google";
 import "./globals.css";
+import { isPreviewBuild } from "@/lib/seo/meta";
 import { SITE_URL } from "@/lib/seo/url";
 
 const fraunces = Fraunces({ subsets: ["latin"], style: ["normal", "italic"], axes: ["opsz", "SOFT", "WONK"], variable: "--font-fraunces", display: "swap" });
@@ -42,7 +43,7 @@ export const metadata: Metadata = {
     description: "Women Care Clinic, Sector 22, Dwarka. Fertility, pregnancy, high-risk pregnancy, laparoscopic and robotic gynaecological surgery, PCOS and menopause care.",
     images: ["/twitter-image/"],
   },
-  robots: process.env.PREVIEW_EXPORT === "1"
+  robots: isPreviewBuild()
     ? { index: false, follow: false }
     : {
         index: true,

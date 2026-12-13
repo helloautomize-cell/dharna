@@ -5,25 +5,9 @@ const isExport = process.env.PREVIEW_EXPORT === "1";
 const canonicalHost = new URL(SITE_URL).host;
 const alternateHost = canonicalHost.startsWith("www.") ? canonicalHost.slice(4) : `www.${canonicalHost}`;
 
+const vercelHost = [{ type: "host" as const, value: "(?<host>.+\.vercel\.app)" }];
+
 const canonicalHostRedirects = [
-  {
-    source: "/",
-    has: [{ type: "host" as const, value: "(?<host>.+\.vercel\.app)" }],
-    destination: SITE_URL,
-    permanent: true,
-  },
-  {
-    source: "/:path(.+\.[A-Za-z0-9]+)",
-    has: [{ type: "host" as const, value: "(?<host>.+\.vercel\.app)" }],
-    destination: `${SITE_URL}/:path`,
-    permanent: true,
-  },
-  {
-    source: "/:path+",
-    has: [{ type: "host" as const, value: "(?<host>.+\.vercel\.app)" }],
-    destination: `${SITE_URL}/:path+/`,
-    permanent: true,
-  },
   {
     source: "/",
     has: [{ type: "host" as const, value: alternateHost }],
@@ -110,6 +94,11 @@ const nextConfig: NextConfig = {
         },
         async headers() {
           return [
+            {
+              source: "/:path*",
+              has: vercelHost,
+              headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
+            },
             {
               source: "/:path*",
               headers: [

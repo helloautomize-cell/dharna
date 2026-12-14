@@ -13,7 +13,7 @@ const links = [
   { label: "About Dr. Gupta", href: "/about-us/" },
   { label: "First visit", href: "/first-visit/" },
   { label: "Visit us", href: "/contact/" },
-  { label: "Questions", href: "/faq/" },
+  { label: "FAQ", href: "/faq/" },
   { label: "Answers", href: "/answers/" },
 ];
 

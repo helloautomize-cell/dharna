@@ -14,6 +14,7 @@ const links = [
   { label: "First visit", href: "/first-visit/" },
   { label: "Visit us", href: "/contact/" },
   { label: "Questions", href: "/faq/" },
+  { label: "Answers", href: "/answers/" },
 ];
 
 export function UtilityBar() {

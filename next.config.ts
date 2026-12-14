@@ -70,6 +70,8 @@ const nextConfig: NextConfig = {
         },
         async rewrites() {
           const markdown = [
+            { source: "/answers/:slug\\.md", destination: "/md/answers/:slug" },
+            { source: "/answers\\.md", destination: "/md/pages/answers" },
             { source: "/services/:slug\\.md", destination: "/md/services/:slug" },
             { source: "/services\\.md", destination: "/md/pages/services" },
             { source: "/first-visit\\.md", destination: "/md/pages/first-visit" },

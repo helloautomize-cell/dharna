@@ -189,7 +189,7 @@ export function Footer() {
           <nav aria-label="Patient information" className="lg:col-span-2">
             <p className="eyebrow">Patients</p>
             <ul className="mt-4 space-y-2 text-[0.96rem]">
-              {[["About Dr. Gupta", "/about-us/"], ["Your first visit", "/first-visit/"], ["Visit us", "/contact/"], ["Questions", "/faq/"], ["Health notes", "/blog/"]].map(([l, h]) => <li key={h}><a className="link-u" href={route(h)}>{l}</a></li>)}
+              {[["About Dr. Gupta", "/about-us/"], ["Your first visit", "/first-visit/"], ["Visit us", "/contact/"], ["Questions", "/faq/"], ["Answers", "/answers/"], ["Health notes", "/blog/"]].map(([l, h]) => <li key={h}><a className="link-u" href={route(h)}>{l}</a></li>)}
             </ul>
           </nav>
           <nav aria-label="Legal" className="lg:col-span-3">

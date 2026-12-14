@@ -4,12 +4,13 @@ import { abs, SITE_URL } from "@/lib/seo/url";
 export const dynamic = "force-static";
 export const dynamicParams = false;
 
-const pages = ["first-visit", "contact", "faq", "services"] as const satisfies readonly MarkdownPageKey[];
+const pages = ["first-visit", "contact", "faq", "services", "answers"] as const satisfies readonly MarkdownPageKey[];
 const canonicalPaths: Record<MarkdownPageKey, string> = {
   "first-visit": "/first-visit/",
   contact: "/contact/",
   faq: "/faq/",
   services: "/services/",
+  answers: "/answers/",
 };
 
 export function generateStaticParams() {

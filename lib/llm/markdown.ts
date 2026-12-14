@@ -5,6 +5,7 @@ import { allFaqs, faqCats } from "../faq";
 import { guides, navGroups } from "../guides";
 import type { Guide } from "../guides/types";
 import { legalDocs } from "../legal";
+import { answers, type AnswerArticle } from "../answers";
 import { localAreas } from "../seo/areas";
 import { isoDate, STATIC_CONTENT_REVIEWED } from "../seo/dates";
 import { markdownPathFor } from "../seo/markdown-path";
@@ -294,6 +295,37 @@ export function faqMarkdown(): string {
   ]);
 }
 
+function markdownWithAbsoluteLinks(markdown: string): string {
+  return markdown.replace(/\]\((\/[^)]+)\)/g, (_match, href) => `](${absolute(href)})`);
+}
+
+export function answersIndexMarkdown(): string {
+  const url = "/answers/";
+  return join([
+    "# Fertility answers",
+    "> Plain-language fertility answer pages reviewed by Dr. Dharna Gupta, covering when to seek help, tests, unexplained infertility, IUI, IVF and treatment costs.",
+    canonicalLine(url),
+    "## Answer pages",
+    answers.map((answer) => `- [${line(answer.title)}](${absolute(`/answers/${answer.slug}/`)}): ${line(answer.description)} Published ${answer.published}.`).join("\n"),
+  ]);
+}
+
+export function answerMarkdown(answer: AnswerArticle): string {
+  const url = `/answers/${answer.slug}/`;
+  const body = answer.body.trim().replace(/^#[^\n]+\n+/, "");
+  return join([
+    `# ${line(answer.title)}`,
+    `> ${line(answer.description)}`,
+    canonicalLine(url),
+    bullet([
+      `Answer page category: ${answer.category}`,
+      `Medically reviewed by ${DOCTOR}: ${answer.published}`,
+      `Primary patient question: ${answer.keyword}`,
+    ]),
+    markdownWithAbsoluteLinks(body),
+  ]);
+}
+
 const questionMap: { group: string; questions: { q: string; path: string }[] }[] = [
   {
     group: "Booking, timing and reaching the clinic",
@@ -311,8 +343,11 @@ const questionMap: { group: string; questions: { q: string; path: string }[] }[]
   {
     group: "Fertility, pregnancy and birth",
     questions: [
-      { q: "How long should we try before seeing a fertility doctor?", path: "/services/infertility-treatment-in-delhi/" },
-      { q: "Is IUI the same as IVF?", path: "/services/infertility-treatment-in-delhi/" },
+      { q: "How long should we try before seeing a fertility doctor?", path: "/answers/when-to-see-infertility-specialist/" },
+      { q: "Which tests are done for infertility in a couple?", path: "/answers/infertility-tests-for-couples/" },
+      { q: "Why are we not conceiving when all reports are normal?", path: "/answers/normal-reports-but-not-conceiving/" },
+      { q: "Is IUI the same as IVF?", path: "/answers/iui-vs-ivf/" },
+      { q: "How much does infertility treatment cost in Delhi?", path: "/answers/infertility-treatment-cost-delhi/" },
       { q: "What happens at pregnancy check-ups?", path: "/services/antenatal-checkup-care/" },
       { q: "Which pregnancies need closer care?", path: "/services/high-risk-pregnancy-specialist-in-dwarka/" },
       { q: "What pain relief is available in labour?", path: "/services/painless-delivery-doctor-in-dwarka-dr-dharna-gupta/" },
@@ -369,6 +404,9 @@ export function llmsTxt(): string {
       (group) =>
         `### ${group.group}\n\n${group.questions.map((item) => `- [${item.q}](${absolute(item.path)})`).join("\n")}`,
     ),
+    "## Answer pages",
+    `- [Browse all fertility answer pages](${absolute("/answers/")}). Markdown index: [answers.md](${absolute("/answers.md")})`,
+    answers.map((answer) => `- [${line(answer.title)}](${absolute(`/answers/${answer.slug}/`)}): ${line(answer.description)}`).join("\n"),
     "## Areas of care",
     `- [Browse all areas of care](${absolute("/services/")}). Markdown index: [services.md](${absolute("/services.md")})`,
     ...navGroups.map((group) => {
@@ -395,6 +433,7 @@ export function llmsTxt(): string {
       `[First visit guide](${absolute("/first-visit/")}) and [first-visit.md](${absolute("/first-visit.md")})`,
       `[Contact, hours and directions](${absolute("/contact/")}) and [contact.md](${absolute("/contact.md")})`,
       `[All patient questions and answers](${absolute("/faq/")}) and [faq.md](${absolute("/faq.md")})`,
+      `[Fertility answer pages](${absolute("/answers/")}) and [answers.md](${absolute("/answers.md")})`,
       `[About Dr. Gupta](${absolute("/about-us/")})`,
     ]),
     "## Short patient education videos",
@@ -434,6 +473,11 @@ export function llmsFullTxt(): string {
     "---",
     servicesIndexMarkdown(),
     "---",
+    answersIndexMarkdown(),
+    "---",
+    "# Fertility answer pages",
+    answers.map((answer) => answerMarkdown(answer)).join("\n\n---\n\n"),
+    "---",
     "# Treatment guides",
     guides.map((guide) => guideMarkdown(guide)).join("\n\n---\n\n"),
     "---",
@@ -441,12 +485,13 @@ export function llmsFullTxt(): string {
   ]);
 }
 
-export type MarkdownPageKey = "first-visit" | "contact" | "faq" | "services";
+export type MarkdownPageKey = "first-visit" | "contact" | "faq" | "services" | "answers";
 
 export function pageMarkdown(key: MarkdownPageKey): string | undefined {
   if (key === "first-visit") return firstVisitMarkdown();
   if (key === "contact") return contactMarkdown();
   if (key === "faq") return faqMarkdown();
   if (key === "services") return servicesIndexMarkdown();
+  if (key === "answers") return answersIndexMarkdown();
   return undefined;
 }

@@ -1,7 +1,7 @@
 export type IconName =
   | "seed" | "bloom" | "fibroid" | "bump" | "heartbeat" | "cradle" | "mother" | "leaf" | "cycle"
   | "scope" | "lens" | "robot" | "shield" | "moon" | "calendar" | "chat" | "steth"
-  | "notes" | "path" | "clock" | "pin" | "phone" | "whatsapp" | "arrow" | "plus" | "check" | "sparkle" | "hands" | "play";
+  | "notes" | "path" | "clock" | "pin" | "phone" | "whatsapp" | "arrow" | "plus" | "check" | "sparkle" | "hands" | "play" | "rupee";
 
 export type Service = {
   slug: string;

@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { posts } from "@/lib/blog";
+import { answers } from "@/lib/answers";
 import { guides } from "@/lib/guides";
 import { legalDocs } from "@/lib/legal";
 import { isoDate, STATIC_CONTENT_REVIEWED } from "@/lib/seo/dates";
@@ -21,6 +22,7 @@ type SitemapEntryInput = {
 };
 
 const latestGuideReview = guides.map((guide) => isoDate(guide.reviewed)).sort().at(-1) ?? STATIC_CONTENT_REVIEWED;
+const latestAnswerReview = answers.map((answer) => answer.updated ?? answer.published).sort().at(-1) ?? STATIC_CONTENT_REVIEWED;
 
 function absoluteImage(path: string): string {
   return `${SITE_URL}${path}`;
@@ -139,6 +141,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: realPosts.length ? 0.6 : 0.3,
     }),
+    entry({
+      path: "/answers/",
+      lastModified: latestAnswerReview,
+      changeFrequency: "weekly",
+      priority: 0.8,
+    }),
+    ...answers.map((answer) =>
+      entry({
+        path: `/answers/${answer.slug}/`,
+        lastModified: answer.updated ?? answer.published,
+        changeFrequency: "monthly",
+        priority: 0.8,
+      }),
+    ),
     ...guides.map((guide) => {
       const video = videoForGuide(guide.slug);
       return entry({

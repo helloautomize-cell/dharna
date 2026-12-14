@@ -6,6 +6,8 @@ import { localAreas } from "./areas";
 import { isoDate, STATIC_CONTENT_REVIEWED } from "./dates";
 import { shortHash, slugify } from "../ids";
 import { videoEmbedUrl, videoForGuide, videoThumbnailUrl } from "../videos";
+import type { AnswerArticle } from "../answers";
+import { parseAnswerArticle } from "../answer-markdown";
 import { abs, SITE_URL } from "./url";
 
 type JsonObject = Record<string, any>;
@@ -521,6 +523,42 @@ export function guideSchemaNodes(guide: Guide): JsonObject[] {
     breadcrumbNode(url, [
       { name: "Areas of care", url: "/services/" },
       { name: guide.name, url: guide.slug },
+    ]),
+  ];
+}
+
+export function answerSchemaNodes(answer: AnswerArticle): JsonObject[] {
+  const path = `/answers/${answer.slug}/`;
+  const url = abs(path);
+  const parsed = parseAnswerArticle(answer.body);
+  const reviewed = answer.updated ?? answer.published;
+  const topic = {
+    "@type": answer.topicType,
+    "@id": `${url}#topic`,
+    name: answer.topic,
+    url,
+  };
+  return [
+    medicalWebpageNode({
+      url: path,
+      name: answer.metaTitle,
+      headline: answer.title,
+      description: answer.description,
+      topics: [topic],
+      lastReviewed: answer.published,
+      dateModified: reviewed,
+      citations: parsed.references.map((source) => ({ t: source, u: "" })),
+      extra: {
+        datePublished: answer.published,
+        abstract: parsed.quickAnswer,
+        keywords: answer.keyword,
+      },
+    }),
+    topic,
+    faqNode(path, parsed.faqs.map((faq) => ({ q: faq.q, a: faq.a.replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/\*\*/g, "") })), { dateModified: reviewed }),
+    breadcrumbNode(path, [
+      { name: "Answers", url: "/answers/" },
+      { name: answer.title, url: path },
     ]),
   ];
 }

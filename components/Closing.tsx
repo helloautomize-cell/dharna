@@ -210,7 +210,7 @@ export function Footer() {
         <div className="mt-10 flex flex-col gap-3 border-t border-line py-6 text-[0.875rem] text-ink-2 lg:flex-row lg:items-center lg:justify-between">
           <p>© 2026 {site.clinicName}, {site.doctor.name}. Information on this site is for education and does not replace a consultation.</p>
           <p>
-            Built &amp; Marketed by{" "}
+            Powered by{" "}
             <a href={site.agency.url} target="_blank" rel="noopener" className="inline-flex min-h-[48px] items-center font-semibold text-ink underline underline-offset-4 lg:min-h-0">{site.agency.name}</a>
           </p>
         </div>

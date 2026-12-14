@@ -210,7 +210,13 @@ export function clinicNode(): JsonObject {
     parentOrganization: ref(IDS.organization),
     areaServed: areasServed,
     knowsLanguage: languages,
-    availableLanguage: languages,
+    contactPoint: {
+      "@type": "ContactPoint",
+      contactType: "appointment booking",
+      telephone: site.phones[0].tel,
+      email,
+      availableLanguage: languages,
+    },
     sameAs: clinicSameAs,
   };
 }
@@ -457,7 +463,10 @@ function topicNodesForGuide(guide: Guide): JsonObject[] {
     name: def.name,
     ...(def.alternateName?.length ? { alternateName: def.alternateName } : {}),
     ...(def.description ? { description: def.description } : {}),
-    ...(def.bodyLocation ? { bodyLocation: def.bodyLocation } : {}),
+    ...(def.bodyLocation && def.type === "MedicalProcedure" ? { bodyLocation: def.bodyLocation } : {}),
+    ...(def.bodyLocation && def.type === "MedicalCondition"
+      ? { associatedAnatomy: { "@type": "AnatomicalStructure", name: def.bodyLocation } }
+      : {}),
     url,
   }));
 }

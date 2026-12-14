@@ -142,7 +142,7 @@ function Plan() {
           </button></div></div>
         ))}
       </div>
-      <p className="absolute bottom-3 left-0 right-0 text-center font-mono text-[0.66rem] uppercase tracking-[0.14em] text-ink-2">Example only · tap an option · every choice explained</p>
+      <p className="absolute bottom-3 left-0 right-0 text-center font-mono text-[0.66rem] uppercase tracking-[0.14em] text-ink">Example only · tap an option · every choice explained</p>
     </div>
   );
 }
@@ -179,10 +179,10 @@ export function ConsultStory() {
                 className={`relative block w-full overflow-hidden rounded-2xl px-5 py-4 text-left transition ${active === i ? "bg-white shadow-[0_20px_50px_-30px_rgba(2,62,62,.5)] ring-1 ring-line" : "hover:bg-white/60"}`}>
                 <span className="flex items-baseline justify-between gap-4">
                   <span className="flex items-baseline gap-3">
-                    <span className={`font-mono text-[0.78rem] ${active === i ? "text-accent" : "text-ink-2"}`}>0{i + 1}</span>
+                    <span className={`font-mono text-[0.78rem] ${active === i ? "text-accent" : "text-ink"}`}>0{i + 1}</span>
                     <span className="display text-[1.5rem] leading-none">{st.tab}</span>
                   </span>
-                  <span className="font-mono text-[0.7rem] uppercase tracking-[0.12em] text-ink-2">{st.time}</span>
+                  <span className="font-mono text-[0.7rem] uppercase tracking-[0.12em] text-ink">{st.time}</span>
                 </span>
                 {active === i && (
                   <span className="mt-3 block">
@@ -204,7 +204,7 @@ export function ConsultStory() {
 
         <div className="lg:col-span-7">
           <div className="relative mx-auto h-[600px] w-full max-w-[620px] sm:h-auto sm:aspect-[6/5] overflow-hidden rounded-[2.2rem] bg-gradient-to-br from-white to-rose-50 shadow-[0_40px_90px_-50px_rgba(2,62,62,.55)] ring-1 ring-line sm:aspect-[6/5]">
-            <div className="absolute left-5 top-4 z-10 flex items-center gap-2 font-mono text-[0.66rem] uppercase tracking-[0.16em] text-ink-2" aria-hidden="true">
+            <div className="absolute left-5 top-4 z-10 flex items-center gap-2 font-mono text-[0.66rem] uppercase tracking-[0.16em] text-ink" aria-hidden="true">
               <span className="h-2 w-2 rounded-full bg-rose-500 a-blink" /> Step 0{active + 1} · {s.tab}
             </div>
             <div key={active} className="absolute inset-0 pt-8" role="tabpanel" aria-label={s.tab}>

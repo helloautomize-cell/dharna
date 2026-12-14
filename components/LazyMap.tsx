@@ -17,7 +17,7 @@ export function LazyMap() {
   return (
     <div ref={box} className="relative aspect-[4/3] w-full overflow-hidden rounded-[2rem] bg-teal-50 ring-1 ring-line">
       {!shown && (
-        <button type="button" onClick={() => setLoad(true)} className="absolute inset-0 grid place-items-center text-center" aria-label="Load the map">
+        <button type="button" onClick={() => setLoad(true)} className="absolute inset-0 grid place-items-center text-center">
           <span aria-hidden="true" className="absolute inset-0 opacity-60" style={{ backgroundImage: "linear-gradient(var(--color-teal-100) 1px, transparent 1px), linear-gradient(90deg, var(--color-teal-100) 1px, transparent 1px)", backgroundSize: "36px 36px" }} />
           <span className="relative">
             <span className="mx-auto grid h-14 w-14 place-items-center rounded-full bg-white text-rose-700 shadow-lg"><Icon name="pin" size={28} duo="rose" /></span>

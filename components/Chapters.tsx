@@ -67,7 +67,7 @@ export function Chapters() {
             {/* text */}
             <div className="relative min-h-[360px] lg:col-span-6">
               {chapters.map((c, idx) => (
-                <article key={c.id} id={`chapter-${c.id}`} role="tabpanel" aria-labelledby={`tab-${c.id}`} className="frame absolute inset-0" data-active={i === idx}>
+                <div key={c.id} id={`chapter-${c.id}`} role="tabpanel" aria-labelledby={`tab-${c.id}`} aria-hidden={i !== idx || undefined} className="frame absolute inset-0" data-active={i === idx}>
                   <p className="eyebrow">{c.eyebrow}</p>
                   <h3 className={`display mt-4 text-[clamp(2.2rem,1.6rem+2.4vw,3.6rem)] leading-[1.05] ${i === idx ? "pop" : ""}`} style={{ ["--d" as string]: "120ms" }}>{c.heading} <span className="accent">{c.accent}</span></h3>
                   <p className={`mt-5 max-w-[32rem] text-[1.08rem] leading-relaxed text-panel-ink/85 ${i === idx ? "pop" : ""}`} style={{ ["--d" as string]: "240ms" }}>{c.body}</p>
@@ -78,7 +78,7 @@ export function Chapters() {
                       </a>
                     ))}
                   </div>
-                </article>
+                </div>
               ))}
             </div>
           </div>
@@ -93,7 +93,7 @@ export function Chapters() {
                 onClick={() => { setI(idx); setAuto(false); }}
                 className={`relative min-h-[52px] shrink-0 snap-start rounded-full px-5 text-[0.95rem] transition lg:flex-1 ${i === idx ? "bg-white text-panel" : "text-panel-ink/75 hover:text-white"}`}
               >
-                <span className="mr-2 font-mono text-[0.7rem] opacity-60">0{idx + 1}</span>{c.tab}
+                <span className={`mr-2 font-mono text-[0.7rem] ${i === idx ? "text-teal-800" : "text-panel-ink/85"}`}>0{idx + 1}</span>{c.tab}
                 {i === idx && auto && seen && <span aria-hidden="true" key={`bar-${i}`} className="absolute inset-x-5 bottom-1.5 h-[2px] origin-left rounded bg-teal-500" style={{ animation: "fill-x 7s linear forwards" }} />}
               </button>
             ))}

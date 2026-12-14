@@ -12,11 +12,6 @@ export function Hero() {
       {/* soft brand wash + grain */}
       <div aria-hidden="true" className="absolute inset-0 -z-10" style={{ background: "var(--brand-wash)" }} />
       <div aria-hidden="true" className="paper-grain absolute inset-0 -z-10 opacity-70" />
-      {/* giant faint editorial word */}
-      <p aria-hidden="true" className="display pointer-events-none absolute -right-6 bottom-[-0.18em] -z-10 select-none text-[clamp(8rem,22vw,22rem)] italic leading-none text-teal-700/[0.06]">
-        Women
-      </p>
-
       <div className="mx-auto max-w-[1320px] px-5 pt-6 pb-14 lg:px-8 lg:pt-10 lg:pb-24">
         {/* magazine masthead */}
         <div className="flex items-center justify-between gap-4 whitespace-nowrap border-b border-ink/15 pb-3 font-mono text-[0.62rem] uppercase tracking-[0.14em] text-ink-2 sm:text-[0.7rem] sm:tracking-[0.18em]">
@@ -25,10 +20,9 @@ export function Hero() {
           <span>Dwarka, New Delhi</span>
         </div>
 
-        <div className="mt-8 grid items-center gap-10 lg:mt-14 lg:grid-cols-12 lg:gap-8">
-          <div className="lg:col-span-7">
+        <div className="mt-6 grid items-center gap-8 lg:mt-14 lg:grid-cols-12">
+          <div className="lg:order-1 lg:col-span-7">
             <p className="eyebrow flex items-center gap-2 text-teal-800">
-              <Image src={img("/images/dr-headshot.jpg")} alt="" width={44} height={44} className="h-11 w-11 shrink-0 rounded-full object-cover ring-2 ring-white lg:hidden" />
               <span className="hidden h-7 w-7 place-items-center rounded-full bg-white text-teal-700 shadow-sm lg:grid"><Icon name="mother" size={16} duo="rose" /></span>
               <span><span className="sm:hidden">{site.doctor.name} · Gynaecologist</span><span className="hidden sm:inline">Obstetrician, gynaecologist and laparoscopic surgeon</span></span>
             </p>
@@ -53,9 +47,9 @@ export function Hero() {
           </div>
 
           {/* portrait arch */}
-          <div className="relative mx-auto w-full max-w-[460px] lg:col-span-5 lg:max-w-none">
-            <HeroOrnament className="absolute -inset-x-10 -top-10 -z-0 h-[calc(100%+5rem)] w-[calc(100%+5rem)]" />
-            <div className="relative z-10 mx-auto aspect-[4/5] w-[82%] overflow-hidden rounded-t-[999px] rounded-b-[2.5rem] bg-teal-100 shadow-[0_40px_80px_-40px_rgba(2,62,62,.55)] ring-1 ring-white/60">
+          <div className="relative order-first mx-auto w-full max-w-[460px] lg:order-2 lg:col-span-5 lg:max-w-none">
+            <HeroOrnament className="absolute -inset-x-10 -top-10 -z-0 hidden h-[calc(100%+5rem)] w-[calc(100%+5rem)] lg:block" />
+            <div className="relative z-10 mx-auto aspect-square w-[76%] lg:aspect-[4/5] lg:w-[82%] overflow-hidden rounded-[2rem] lg:rounded-t-[999px] lg:rounded-b-[2.5rem] bg-teal-100 shadow-[0_40px_80px_-40px_rgba(2,62,62,.55)] ring-1 ring-white/60">
               <Image
                 src={img("/images/dr-portrait-coat.jpg")}
                 alt="Dr. Dharna Gupta in her white coat"

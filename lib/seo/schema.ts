@@ -545,7 +545,7 @@ export function answerSchemaNodes(answer: AnswerArticle): JsonObject[] {
       headline: answer.title,
       description: answer.description,
       topics: [topic],
-      lastReviewed: answer.published,
+      lastReviewed: reviewed,
       dateModified: reviewed,
       citations: parsed.references.map((source) => ({ t: source, u: "" })),
       extra: {

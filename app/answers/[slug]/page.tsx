@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function Page({ params }: { params: Promise<{ slug: string }> }) {
   const answer = answerBySlug((await params).slug);
   if (!answer) notFound();
-  const jsonLd = pageGraph(...answerSchemaNodes(answer));
+  const jsonLd = answer.schemaJson ? JSON.parse(answer.schemaJson) as object : pageGraph(...answerSchemaNodes(answer));
   return (
     <PageShell jsonLd={jsonLd}>
       <AnswerArticle article={answer} />

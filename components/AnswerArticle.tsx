@@ -72,7 +72,7 @@ function SectionBody({ section }: { section: AnswerSection }) {
       </div>
     );
   }
-  if (section.title === "A note from Dr. Gupta") {
+  if (section.title === "A note from Dr. Gupta" || section.title === "Doctor's Note") {
     return (
       <figure className="mt-6 rounded-3xl bg-teal-50 p-7 ring-1 ring-teal-100">
         <span className="grid h-11 w-11 place-items-center rounded-2xl bg-white text-teal-700"><Icon name="steth" size={22} /></span>

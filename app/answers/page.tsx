@@ -8,10 +8,10 @@ import { abs } from "@/lib/seo/url";
 
 const url = "/answers/";
 const absoluteUrl = abs(url);
-const description = "Plain-language fertility answer pages reviewed by Dr. Dharna Gupta, covering when to seek help, tests, unexplained infertility, IUI, IVF and treatment costs.";
+const description = "Plain-language fertility and pregnancy answer pages reviewed by Dr. Dharna Gupta, covering when to seek help, tests, IUI, IVF, treatment costs, antenatal care, high-risk pregnancy and postnatal follow-up.";
 
 export const metadata: Metadata = pageMeta({
-  title: "Fertility answers",
+  title: "Fertility and pregnancy answers",
   description,
   path: url,
   markdown: true,
@@ -20,14 +20,14 @@ export const metadata: Metadata = pageMeta({
 const jsonLd = pageGraph(
   webpageNode({
     url,
-    name: "Fertility answers",
+    name: "Fertility and pregnancy answers",
     description,
     type: "CollectionPage",
     extra: { mainEntity: { "@id": `${absoluteUrl}#itemlist` } },
   }),
   itemListNode({
     url,
-    name: "Fertility answer pages",
+    name: "Fertility and pregnancy answer pages",
     items: answers.map((answer) => ({ name: answer.title, url: `/answers/${answer.slug}/`, description: answer.description })),
   }),
   breadcrumbNode(url, [{ name: "Answers", url }]),

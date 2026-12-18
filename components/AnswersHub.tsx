@@ -22,14 +22,14 @@ export function AnswersHub() {
               <p className="eyebrow about-rise">Answer pages · clear, direct and doctor-reviewed</p>
               <h1 id="answers-title" className="display about-rise mt-6 text-[clamp(2.8rem,1.6rem+5vw,5.8rem)] leading-[0.98]" style={{ ["--d" as string]: "80ms" }}>Straight answers <span className="accent">before you visit.</span></h1>
             </div>
-            <p className="about-rise text-[1.1rem] leading-relaxed text-ink-2 lg:col-span-4" style={{ ["--d" as string]: "200ms" }}>Short, practical explanations of common fertility questions, each reviewed by {site.doctor.name} and written for couples in Delhi.</p>
+            <p className="about-rise text-[1.1rem] leading-relaxed text-ink-2 lg:col-span-4" style={{ ["--d" as string]: "200ms" }}>Short, practical explanations of common fertility and pregnancy questions, each reviewed by {site.doctor.name} and written for families in Delhi.</p>
           </div>
         </div>
       </section>
 
       <section className={`${wrap} pb-20 lg:pb-24`} aria-labelledby="answers-list">
         <div className="flex flex-wrap items-end justify-between gap-4">
-          <h2 id="answers-list" className="display text-[clamp(1.8rem,1.3rem+1.8vw,2.8rem)]">Fertility <span className="accent">questions</span></h2>
+          <h2 id="answers-list" className="display text-[clamp(1.8rem,1.3rem+1.8vw,2.8rem)]">Fertility and pregnancy <span className="accent">questions</span></h2>
           <p className="text-[1rem] text-ink-2">{list.length} doctor-reviewed answer pages</p>
         </div>
         <div className="mt-10 grid gap-6 md:grid-cols-2 xl:grid-cols-3">

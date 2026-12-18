@@ -104,7 +104,7 @@ If you would like an assessment, [book a fertility consultation](/contact/) at W
 - [Infertility treatment options for women in Dwarka, Delhi](/blog/infertility-treatment-options-for-women-in-dwarka-delhi/)
 - [Why we are not conceiving even when all reports are normal](/answers/normal-reports-but-not-conceiving/)
 - [What infertility treatment costs in Delhi](/answers/infertility-treatment-cost-delhi/)
-- [Checking whether PCOS is behind irregular ovulation](/answers/pcos-symptoms-and-diagnosis/)
+- [Checking whether PCOS is behind irregular ovulation](/services/pcos-management/)
 
 ## References
 
@@ -375,7 +375,7 @@ For a step-by-step fertility work-up, [book an appointment at the clinic](/conta
 - [Treatment options for women with infertility in Dwarka](/blog/infertility-treatment-options-for-women-in-dwarka-delhi/)
 - [IUI or IVF: how to choose the right fertility treatment](/answers/iui-vs-ivf/)
 - [What infertility treatment costs in Delhi, with IUI and IVF ranges](/answers/infertility-treatment-cost-delhi/)
-- [Tests advised after two or more miscarriages](/answers/recurrent-miscarriage-tests/)
+- [Tests advised after two or more miscarriages](/services/infertility-treatment-in-delhi/)
 
 ## References
 
@@ -646,7 +646,7 @@ If you have normal reports but no pregnancy, a [fertility consultation at our cl
 
 - [When to consult an infertility specialist](/answers/when-to-see-infertility-specialist/)
 - [Options for infertility treatment in Dwarka](/blog/infertility-treatment-options-for-women-in-dwarka-delhi/)
-- [Can I get pregnant if I have PCOS?](/answers/pregnancy-with-pcos/)
+- [Can I get pregnant if I have PCOS?](/services/pcos-management/)
 - [Fertility treatment price ranges for IUI and IVF](/answers/infertility-treatment-cost-delhi/)
 
 ## References

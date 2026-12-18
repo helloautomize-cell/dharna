@@ -2,6 +2,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { route } from "@/lib/asset";
 import { site } from "@/lib/site-config";
+import { askAbout } from "@/lib/whatsapp";
 import { services, type IconName } from "@/lib/content";
 import { answers, type AnswerArticle as AnswerArticleType } from "@/lib/answers";
 import { parseAnswerArticle, type AnswerBlock, type AnswerSection } from "@/lib/answer-markdown";
@@ -225,6 +226,10 @@ export function AnswerArticle({ article }: { article: AnswerArticleType }) {
               <p className="eyebrow !text-teal-200">Next step</p>
               <h2 id="consult-h" className="display mt-3 text-[2rem] leading-tight text-white">Consult {site.doctor.name}</h2>
               <p className="mt-4 text-[1.03rem] leading-relaxed text-panel-ink/90">{renderInline(doc.consult)}</p>
+              <div className="on-panel mt-6 flex flex-wrap gap-3 [&_a.btn-primary]:!text-white [&_a.btn-ghost]:!text-panel-ink">
+                <a href={askAbout(article.title.toLowerCase())} target="_blank" rel="noopener" className="btn btn-primary btn-split">Ask on WhatsApp <span className="orb"><Icon name="arrow" size={18} duo="none" /></span></a>
+                <a href={`tel:${site.phones[0].tel}`} className="btn btn-ghost"><Icon name="phone" size={18} duo="none" /> Call the clinic</a>
+              </div>
             </section>
           )}
 

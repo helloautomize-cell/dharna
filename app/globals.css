@@ -278,3 +278,18 @@ main { padding-bottom: calc(72px + env(safe-area-inset-bottom)); }
   header, footer, nav[aria-label="Quick actions"], [aria-label="Quick contact"] { display: none !important; }
   body { background: #fff; }
 }
+
+/* ── Premium CTA kit (Dec 2026): bloom fill, orb arrow launch, soft shine ── */
+@keyframes dg-launch { 0% { transform: translateX(0); } 45% { transform: translateX(22px); } 45.1% { transform: translateX(-22px); } 100% { transform: translateX(0); } }
+@keyframes dg-shine { from { transform: translateX(-130%) skewX(-18deg); } to { transform: translateX(330%) skewX(-18deg); } }
+body .btn-primary { position: relative; overflow: hidden; isolation: isolate; }
+body .btn-primary::before { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: radial-gradient(circle at var(--bx, 50%) 120%, var(--color-teal-800), transparent 70%); opacity: 0; transform: scale(.6); transition: opacity .45s, transform .6s var(--ease-soft); }
+body .btn-primary:hover::before { opacity: 1; transform: scale(1.6); }
+body .btn-primary::after { content: ""; position: absolute; top: 0; bottom: 0; left: 0; width: 34%; background: linear-gradient(90deg, transparent, rgba(255,255,255,.35), transparent); transform: translateX(-130%) skewX(-18deg); pointer-events: none; }
+body .btn-primary:hover::after { animation: dg-shine .9s var(--ease-soft); }
+body .btn-primary:hover { background: var(--accent); transform: translateY(-2px); box-shadow: 0 0 0 5px rgba(8,111,111,.14), 0 18px 34px -14px rgba(8,111,111,.75); }
+body .btn-split .orb { overflow: hidden; background: #fff; color: var(--accent); }
+body .btn-split:hover .orb { transform: rotate(-45deg) scale(1.08); }
+body .btn-split:hover .orb svg { animation: dg-launch .6s cubic-bezier(.65,0,.35,1); }
+body .btn-ghost:hover { transform: translateY(-2px); }
+@media (prefers-reduced-motion: reduce) { body .btn-primary:hover::after, body .btn-split:hover .orb svg { animation: none; } }

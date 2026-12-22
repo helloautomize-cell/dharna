@@ -326,7 +326,7 @@ Rest when the baby sleeps, accept help from family, and eat regular meals with d
 
 ## When can I resume intercourse, exercise and contraception?
 
-Most women can resume intercourse when bleeding has stopped and they feel comfortable, often after the 6-week review. Gentle walking can start within days. From about 6 weeks, after your check, you can add brisk walking, light jogging and gentle exercise. After a caesarean, exercises that work the abdominal (core) muscles hard, and heavy lifting, should wait at least 6 months, until the wound has fully healed. Ovulation can return before your first period, even while breastfeeding, so contraception should be chosen early. Options suitable after delivery are discussed in [choosing a contraceptive method after delivery](/answers/contraception-options-india/).
+Most women can resume intercourse when bleeding has stopped and they feel comfortable, often after the 6-week review. Gentle walking can start within days. From about 6 weeks, after your check, you can add brisk walking, light jogging and gentle exercise. After a caesarean, exercises that work the abdominal (core) muscles hard, and heavy lifting, should wait at least 6 months, until the wound has fully healed. Ovulation can return before your first period, even while breastfeeding, so contraception should be chosen early. Options suitable after delivery are discussed in [choosing a contraceptive method after delivery](/services/family-planning-services/).
 
 ## From the Clinic: a case example
 

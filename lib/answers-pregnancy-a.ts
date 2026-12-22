@@ -67,7 +67,7 @@ In early pregnancy, see a doctor the same day if you have:
 - vomiting that stops you keeping food or fluids down for a day, very dark urine or no urine for 8 hours, dizziness on standing, or blood in the vomit
 - fever of 38°C or above
 
-Go to the nearest hospital emergency at once for sudden severe abdominal pain, fainting or heavy bleeding, because an ectopic pregnancy can cause internal bleeding. If bleeding does begin, our page on [what to do after a miscarriage](/answers/what-to-do-after-miscarriage/) explains what happens next. For pain later in pregnancy, read [stomach pain during pregnancy](/answers/stomach-pain-during-pregnancy/).
+Go to the nearest hospital emergency at once for sudden severe abdominal pain, fainting or heavy bleeding, because an ectopic pregnancy can cause internal bleeding. If bleeding does begin, our page on [what to do after a miscarriage](/services/care-of-pregnancy-loss/) explains what happens next. For pain later in pregnancy, read [stomach pain during pregnancy](/answers/stomach-pain-during-pregnancy/).
 
 ## From the Clinic: a case example
 
@@ -612,7 +612,7 @@ In the first trimester, see a doctor the same day if you have:
 - dizziness or fainting
 - cramping with heavy bleeding or passing of clots
 
-If a scan has not yet confirmed that the pregnancy is in the womb, treat any new pain as urgent, because an ectopic pregnancy outside the uterus can be life-threatening. If a loss does occur, see [what happens after a miscarriage](/answers/what-to-do-after-miscarriage/).
+If a scan has not yet confirmed that the pregnancy is in the womb, treat any new pain as urgent, because an ectopic pregnancy outside the uterus can be life-threatening. If a loss does occur, see [what happens after a miscarriage](/services/care-of-pregnancy-loss/).
 
 ## Which pain in later pregnancy needs urgent care?
 

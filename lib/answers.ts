@@ -3,6 +3,8 @@ import { fertilityAnswersA } from "./answers-fertility-a";
 import { fertilityAnswersB } from "./answers-fertility-b";
 import { pregnancyAnswersA } from "./answers-pregnancy-a";
 import { pregnancyAnswersB } from "./answers-pregnancy-b";
+import { surgeryAnswersA } from "./answers-surgery-a";
+import { surgeryAnswersB } from "./answers-surgery-b";
 
 export type AnswerArticle = {
   slug: string;
@@ -26,6 +28,8 @@ export const answers: AnswerArticle[] = [
   ...fertilityAnswersB,
   ...pregnancyAnswersA,
   ...pregnancyAnswersB,
+  ...surgeryAnswersA,
+  ...surgeryAnswersB,
 ];
 
 export function answerBySlug(slug: string): AnswerArticle | undefined {

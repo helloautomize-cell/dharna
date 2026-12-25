@@ -261,7 +261,7 @@ A hysteroscope is a slim telescope, thinner than a pencil, with a light and a ca
 
 ## Why is hysteroscopy done?
 
-It is the most accurate way to see the inside of the uterus, and it allows treatment in the same sitting. Our site lists several conditions, including polyps, septum, adhesions, myomas and impacted IUDs. Bleeding problems are discussed in [hysteroscopy for abnormal bleeding, polyps and fibroids](/services/hysteroscopic-surgery-delhi/).
+It is the most accurate way to see the inside of the uterus, and it allows treatment in the same sitting. Our site lists several conditions, including polyps, septum, adhesions, myomas and impacted IUDs. Bleeding problems are discussed in [hysteroscopy for abnormal bleeding, polyps and fibroids](/answers/hysteroscopy-for-abnormal-bleeding/).
 
 | Problem | What hysteroscopy does |
 |---|---|
@@ -282,7 +282,7 @@ Serious complications are uncommon. The uterus can be perforated by an instrumen
 
 ## What happens after the procedure?
 
-You will have cramps and light bleeding or watery discharge for a few days, occasionally up to two weeks. Most women resume desk work in one to three days and everyday activity in a week. We advise avoiding intercourse, tampons and swimming for one to two weeks, until bleeding stops. Samples go to the laboratory, and results come in about a week. We review you after the report. For cost and recovery in detail, see [how much hysteroscopy costs and how long recovery takes](/services/hysteroscopic-surgery-delhi/).
+You will have cramps and light bleeding or watery discharge for a few days, occasionally up to two weeks. Most women resume desk work in one to three days and everyday activity in a week. We advise avoiding intercourse, tampons and swimming for one to two weeks, until bleeding stops. Samples go to the laboratory, and results come in about a week. We review you after the report. For cost and recovery in detail, see [how much hysteroscopy costs and how long recovery takes](/answers/hysteroscopy-cost-and-recovery/).
 
 ## From the Clinic: a case example
 

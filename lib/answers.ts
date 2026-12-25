@@ -3,6 +3,8 @@ import { fertilityAnswersA } from "./answers-fertility-a";
 import { fertilityAnswersB } from "./answers-fertility-b";
 import { pregnancyAnswersA } from "./answers-pregnancy-a";
 import { pregnancyAnswersB } from "./answers-pregnancy-b";
+import { gynaecologyAnswersA } from "./answers-gynae-a";
+import { gynaecologyAnswersB } from "./answers-gynae-b";
 import { surgeryAnswersA } from "./answers-surgery-a";
 import { surgeryAnswersB } from "./answers-surgery-b";
 
@@ -30,6 +32,8 @@ export const answers: AnswerArticle[] = [
   ...pregnancyAnswersB,
   ...surgeryAnswersA,
   ...surgeryAnswersB,
+  ...gynaecologyAnswersA,
+  ...gynaecologyAnswersB,
 ];
 
 export function answerBySlug(slug: string): AnswerArticle | undefined {

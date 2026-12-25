@@ -302,8 +302,8 @@ function markdownWithAbsoluteLinks(markdown: string): string {
 export function answersIndexMarkdown(): string {
   const url = "/answers/";
   return join([
-    "# Fertility, pregnancy and surgery answers",
-    "> Plain-language fertility, pregnancy and surgery answer pages reviewed by Dr. Dharna Gupta, covering when to seek help, tests, IUI, IVF, treatment costs, antenatal care, high-risk pregnancy, postnatal follow-up, keyhole and robotic surgery, and hysteroscopy.",
+    "# Fertility, pregnancy, gynaecology and surgery answers",
+    "> Plain-language fertility, pregnancy, gynaecology and surgery answer pages reviewed by Dr. Dharna Gupta, covering when to seek help, tests, IUI, IVF, treatment costs, antenatal care, high-risk pregnancy, postnatal follow-up, choosing a gynaecologist, irregular periods, contraception, well woman checkups, keyhole and robotic surgery, and hysteroscopy.",
     canonicalLine(url),
     "## Answer pages",
     answers.map((answer) => `- [${line(answer.title)}](${absolute(`/answers/${answer.slug}/`)}): ${line(answer.description)} Published ${answer.published}.`).join("\n"),
@@ -405,7 +405,7 @@ export function llmsTxt(): string {
         `### ${group.group}\n\n${group.questions.map((item) => `- [${item.q}](${absolute(item.path)})`).join("\n")}`,
     ),
     "## Answer pages",
-    `- [Browse all fertility, pregnancy and surgery answer pages](${absolute("/answers/")}). Markdown index: [answers.md](${absolute("/answers.md")})`,
+    `- [Browse all fertility, pregnancy, gynaecology and surgery answer pages](${absolute("/answers/")}). Markdown index: [answers.md](${absolute("/answers.md")})`,
     answers.map((answer) => `- [${line(answer.title)}](${absolute(`/answers/${answer.slug}/`)}): ${line(answer.description)}`).join("\n"),
     "## Areas of care",
     `- [Browse all areas of care](${absolute("/services/")}). Markdown index: [services.md](${absolute("/services.md")})`,
@@ -433,7 +433,7 @@ export function llmsTxt(): string {
       `[First visit guide](${absolute("/first-visit/")}) and [first-visit.md](${absolute("/first-visit.md")})`,
       `[Contact, hours and directions](${absolute("/contact/")}) and [contact.md](${absolute("/contact.md")})`,
       `[All patient questions and answers](${absolute("/faq/")}) and [faq.md](${absolute("/faq.md")})`,
-      `[Fertility, pregnancy and surgery answer pages](${absolute("/answers/")}) and [answers.md](${absolute("/answers.md")})`,
+      `[Fertility, pregnancy, gynaecology and surgery answer pages](${absolute("/answers/")}) and [answers.md](${absolute("/answers.md")})`,
       `[About Dr. Gupta](${absolute("/about-us/")})`,
     ]),
     "## Short patient education videos",
@@ -475,7 +475,7 @@ export function llmsFullTxt(): string {
     "---",
     answersIndexMarkdown(),
     "---",
-    "# Fertility, pregnancy and surgery answer pages",
+    "# Fertility, pregnancy, gynaecology and surgery answer pages",
     answers.map((answer) => answerMarkdown(answer)).join("\n\n---\n\n"),
     "---",
     "# Treatment guides",

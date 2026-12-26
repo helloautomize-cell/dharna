@@ -50,7 +50,7 @@ A clinical breast examination at each yearly visit and awareness of changes in y
 
 ## Which general health tests should be included?
 
-We check blood pressure, weight, waist and haemoglobin. From 30, a fasting sugar or HbA1c test is sensible, particularly in women with a family history of diabetes or PCOS, a link described in [diet and daily habits for managing PCOS](/services/pcos-management/). Cholesterol and thyroid tests are added from the forties or earlier if risk is present. Vitamin D and B12 are worth checking in vegetarians and women with fatigue. Bone density is advised after menopause or earlier with risk factors, such as long steroid use or early menopause.
+We check blood pressure, weight, waist and haemoglobin. From 30, a fasting sugar or HbA1c test is sensible, particularly in women with a family history of diabetes or PCOS, a link described in [diet and daily habits for managing PCOS](/answers/pcos-diet-and-lifestyle-india/). Cholesterol and thyroid tests are added from the forties or earlier if risk is present. Vitamin D and B12 are worth checking in vegetarians and women with fatigue. Bone density is advised after menopause or earlier with risk factors, such as long steroid use or early menopause.
 
 ## Do I need a checkup if I feel well and am not planning pregnancy?
 

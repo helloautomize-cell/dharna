@@ -162,7 +162,7 @@ We begin with a urine pregnancy test, then a blood count, thyroid function and p
 
 ## How are irregular periods treated?
 
-Treatment follows the cause. Thyroid disease is treated with medicine and cycles often normalise. PCOS is managed with lifestyle change and hormonal treatment, as described in [how doctors diagnose PCOS](/services/pcos-management/). Weight, diet and stress are addressed when they are the trigger. Heavy bleeding may need medicines, a hormone coil or removal of a polyp or fibroid. In perimenopause, we discuss symptom relief and the screening that suits your age.
+Treatment follows the cause. Thyroid disease is treated with medicine and cycles often normalise. PCOS is managed with lifestyle change and hormonal treatment, as described in [how doctors diagnose PCOS](/answers/pcos-symptoms-and-diagnosis/). Weight, diet and stress are addressed when they are the trigger. Heavy bleeding may need medicines, a hormone coil or removal of a polyp or fibroid. In perimenopause, we discuss symptom relief and the screening that suits your age.
 
 ## Can stress, travel or weight change alone upset my periods?
 
